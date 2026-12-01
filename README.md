@@ -9,8 +9,8 @@ variable `INSPIRE_AUTHOR`.
 - `skills/hep-network-builder/SKILL.md`, `skills/hep-ph-network-match/SKILL.md`, `skills/hep-ph-topic-boost/SKILL.md`
   (`tools/boost_topics.py`: watch topics that lift a given paper) — the skills with the current code
   (upload them in claude.ai → Settings → Capabilities → Skills to update the skills).
-- `.github/workflows/hep-ph-pages.yml` — runs once each weekday evening, 21:17 Bogotá, Monday–Friday (and on demand from the
-  Actions tab), rebuilds the network when it is older than 7 days (so new papers citing the author join it), builds the
+- `.github/workflows/hep-ph-pages.yml` — runs each weekday evening, 21:17 Bogotá, Monday–Friday, with a backup run at 08:17 the
+  next morning in case GitHub skips the evening one (and on demand from the Actions tab), rebuilds the network when it is older than 7 days (so new papers citing the author join it), builds the
   pages and publishes them to GitHub Pages.
 - Branch **`site`** (made and updated by the workflow, never edited by hand) — the generated files:
   `index.html`, one `hep-ph-YYYY-MM-DD.html` per day (papers above the threshold, the network graph, then in a collapsed
@@ -48,7 +48,7 @@ is a repository variable.
    author's citation network from INSPIRE (10–25 minutes), then the pages for the last 5 arXiv hep-ph
    announcement days, creates the `site` branch with the generated files and publishes them.
 7. **Open the site** at `https://<github-user>.github.io/hep-ph/` (the run's *deploy* step shows the
-   address). From then on it updates by itself every weekday evening (21:17 Bogotá) and rebuilds the
+   address). From then on it updates by itself every weekday evening (21:17 Bogotá, with a backup run at 08:17 the next morning) and rebuilds the
    network weekly.
 
 **Optional settings.** Add any of these as repository variables, next to `INSPIRE_AUTHOR`
@@ -76,8 +76,11 @@ is a repository variable.
 | `EXTRA_TOPICS` | (none) | Your **watch topics**: phrases you want to count in the shared-topics part even if your own papers don't use them, as `phrase=weight; phrase=weight` (weight 1 by default, at most 4; 2–5 words, no filler words such as "into"). Example: `neutrino portal=1; MeV dark matter=1.5`. Matching papers list them as "Your watch topics: …". The hep-ph-topic-boost skill suggests phrases and weights to lift a given paper. |
 | `TOPIC_HALF_LIFE` | `5` | Recent topics weigh more: in the shared-topics part of the score, a paper's use of a phrase counts half as much every this many years (`0` turns it off). Only the topic weights change, not the network. |
 
-The time of the daily run (21:17 Bogotá) is the one setting that cannot be a variable: GitHub needs
-it written in `.github/workflows/hep-ph-pages.yml` (`cron`, in UTC). Editing that line is fine, but it
+The times of the daily runs (21:17 Bogotá, and the 08:17 backup) are the one setting that cannot be a
+variable: GitHub needs them written in `.github/workflows/hep-ph-pages.yml` (`cron`, in UTC). GitHub
+treats these times as best effort: runs often start hours late and are sometimes skipped, which is
+why there is a backup run. A missing day can always be filled by hand with **Run workflow** in the
+Actions tab. Editing that line is fine, but it
 may then need a quick conflict fix when syncing the fork.
 
 **Keeping the fork up to date.** When this repository gets improvements, click **Sync fork** on the
