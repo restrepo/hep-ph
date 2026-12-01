@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-01",
+  "page": "hep-ph-2026-12-01.html",
+  "built": "2026-12-01",
+  "code": "fe3c41287942",
+  "nlist": 38,
+  "nrel": 8,
+  "top": [
+   {
+    "arxiv": "2611.38723",
+    "title": "Probing Physics Beyond the Standard Model with Precision Reactor CE$ν$NS Data from CONUS+",
+    "score": 47.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2611.38127",
+    "title": "Count-Model Validation and Vector NSI Inference with Public CONUS+ Reactor Spectra",
+    "score": 28.9,
+    "section": "new"
+   },
+   {
+    "arxiv": "2611.38197",
+    "title": "ADROIT: Agentic Dark matter Reinterpretation and Operator Inference Toolkit",
+    "score": 25.6,
+    "section": "new"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "page": "hep-ph-2026-11-30.html",
+  "built": "2026-12-01",
+  "code": "fe3c41287942",
+  "nlist": 125,
+  "nrel": 24,
+  "top": [
+   {
+    "arxiv": "2601.00436",
+    "title": "Anatomy of RHN DM relic in the vanilla scotogenic neutrino mass model",
+    "score": 59.6,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2608.23521",
+    "title": "Generalized chiral <math display=\"inline\"><mi>U</mi><mo stretchy=\"false\">(</mo><mn>1</mn><msub><mo stretchy=\"false\">)</mo><mrow><mi>B</mi><mo>-</mo><mi>L</mi></mrow></msub></math>: Toward a less constrained <math display=\"inline\"><msup><mi>Z</mi><mo>′</mo></msup></math> and dark matter",
+    "score": 54.9,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2611.16553",
+    "title": "Inelastic Scalar Dark Matter in a Gauged $U(1)_{B-L}$ Model and its LZ Phenomenology",
+    "score": 50.1,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-11-26",
   "page": "hep-ph-2026-11-26.html",
   "built": "2026-11-28",
