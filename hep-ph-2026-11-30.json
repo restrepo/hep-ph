@@ -20,8 +20,8 @@
 "3084425",
 "2855372",
 "2940359",
-"2802335",
 "2072357",
+"2802335",
 "2115290",
 "1918090",
 "1294681",
@@ -166,8 +166,8 @@
 "abstract": "Motivated by the high-energy nuclear-recoil candidate event at $248 \\mathrm{keV}$ recently reported by the LUX-ZEPLIN (LZ) experiment, we investigate inelastic scalar dark matter (DM) in a gauged $U(1)_{B-L}$ extension of the Standard Model. The dark sector consists of two complex scalar singlets, $Φ$ and $S$, where spontaneous breaking of $U(1)_{B-L}$ splits $Φ$ into two nearly degenerate real scalars $ϕ_1$ and $ϕ_2$ ($m_{ϕ_1} > m_{ϕ_2}$) with gauge interactions mediated by the $U(1)_{B-L}$ gauge boson $A'$. Depending on the lifetime of the heavier state $ϕ_1$ for the decay $ϕ_1 \\to ϕ_2 ν\\barν$, this framework can realize either an exothermic or an endothermic scattering regime. We examine the thermal relic abundance of the dark scalars, calculate the predicted nuclear-recoil spectra in LZ under both the Standard Halo Model (SHM) and a Milky Way plus Large Magellanic Cloud (MW+LMC) halo model, and perform a profile-likelihood analysis incorporating the heavier-state lifetime or depletion conditions, the relic-density requirement, and the collider bound. Although the gauged $U(1)_{B-L}$ model accommodates both exothermic and endothermic DM, we find that the LZ data strongly favor the endothermic scenario, whereas the exothermic realization struggles to explain the observed signal. In the exothermic regime, requiring $ϕ_1$ to survive until today severely suppresses the nuclear-recoil cross section, leaving fewer than $10^{-3}$ events in the $[215.5, 280.5]\\,\\mathrm{keV}$ signal interval. By contrast, the endothermic scenario is unsuppressed by the heavy-state depletion condition and naturally accounts for the LZ event for $m_ϕ\\sim 1.0$--$1.6\\,\\mathrm{TeV}$ and $Δm \\sim 376$--$497\\,\\mathrm{keV}$, with the LMC high-velocity tail further extending the preferred parameter space toward larger mass splittings.",
 "citR": [],
 "citE": [
-"3201080",
 "3202840",
+"3201080",
 "1393299"
 ],
 "topR": [
