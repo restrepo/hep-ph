@@ -552,7 +552,7 @@
 ],
 "topR": [
 [
-0.015,
+0.014,
 "1755250"
 ],
 [
@@ -589,7 +589,7 @@
 0.0,
 0.09
 ],
-"score": 21.0
+"score": 20.9
 },
 {
 "arxiv": "2611.18824",
@@ -2934,7 +2934,7 @@
 "recid": "3236305",
 "src": "INSPIRE",
 "nref": 59,
-"title": "flavorSU: AI agent for flavor SU(3) analysis of heavy hadron weak decays",
+"title": "flavorSU(3): AI agent for flavor SU(3) analysis of heavy hadron weak decays",
 "authors": [
 "Mu-Hua Zhang",
 "Wei Wang",
