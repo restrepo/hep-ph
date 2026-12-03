@@ -1,16 +1,44 @@
 [
  {
+  "date": "2026-12-02",
+  "page": "hep-ph-2026-12-02.html",
+  "built": "2026-12-02",
+  "code": "fe3c41287942",
+  "nlist": 97,
+  "nrel": 19,
+  "top": [
+   {
+    "arxiv": "2609.21011",
+    "title": "Endothermic Z'-Portal Dark Matter: LZ-LHC Complementarity",
+    "score": 41.7,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.01425",
+    "title": "Projected Sensitivity to Lepton Flavor Violating Axions at MACE",
+    "score": 32.2,
+    "section": "cross"
+   },
+   {
+    "arxiv": "2612.00669",
+    "title": "A Fixed-Target Neutrino Experiment with Muon Accelerators: Probing GeV-Scale Heavy Neutral Leptons",
+    "score": 31.3,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "page": "hep-ph-2026-12-01.html",
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "code": "fe3c41287942",
   "nlist": 38,
-  "nrel": 8,
+  "nrel": 7,
   "top": [
    {
     "arxiv": "2611.38723",
     "title": "Probing Physics Beyond the Standard Model with Precision Reactor CE$ν$NS Data from CONUS+",
-    "score": 47.1,
+    "score": 47.2,
     "section": "new"
    },
    {
@@ -22,7 +50,7 @@
    {
     "arxiv": "2611.38197",
     "title": "ADROIT: Agentic Dark matter Reinterpretation and Operator Inference Toolkit",
-    "score": 25.6,
+    "score": 27.7,
     "section": "new"
    }
   ]
@@ -30,7 +58,7 @@
  {
   "date": "2026-11-30",
   "page": "hep-ph-2026-11-30.html",
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "code": "fe3c41287942",
   "nlist": 125,
   "nrel": 24,
@@ -44,7 +72,7 @@
    {
     "arxiv": "2608.23521",
     "title": "Generalized chiral $U(1)_{B-L}$: Toward a less constrained $Z'$ and dark matter",
-    "score": 54.9,
+    "score": 55.0,
     "section": "replacement"
    },
    {

@@ -15,13 +15,13 @@
 "citR": [],
 "citE": [
 "3070024",
-"2962467",
 "3084425",
+"2962467",
 "2134261",
 "2855372",
-"2940359",
 "2802335",
 "2072357",
+"2940359",
 "2115290",
 "1918090",
 "1294681",
@@ -55,7 +55,7 @@
 "2855372"
 ],
 [
-0.18,
+0.181,
 "3084425"
 ]
 ],
@@ -122,7 +122,7 @@
 "1475692"
 ],
 [
-0.11,
+0.111,
 "1589459"
 ]
 ],
@@ -148,7 +148,7 @@
 0.0,
 0.98
 ],
-"score": 54.9
+"score": 55.0
 },
 {
 "arxiv": "2611.16553",
@@ -195,7 +195,7 @@
 ],
 [
 0.038,
-"1475692"
+"3235692"
 ]
 ],
 "isme": false,
@@ -209,7 +209,7 @@
 0.1,
 1,
 0.0,
-0.29
+0.28
 ],
 "score": 50.1
 },
@@ -249,16 +249,16 @@
 ],
 "topE": [
 [
-0.318,
+0.32,
 "3202840"
 ],
 [
-0.192,
+0.193,
 "3201080"
 ],
 [
-0.05,
-"3206672"
+0.118,
+"3235692"
 ]
 ],
 "isme": false,
@@ -272,7 +272,7 @@
 0.0,
 0.07
 ],
-"score": 40.1
+"score": 40.2
 },
 {
 "arxiv": "2611.36065",
@@ -319,7 +319,7 @@
 "2614876"
 ],
 [
-0.119,
+0.118,
 "1634858"
 ]
 ],
@@ -369,11 +369,11 @@
 ],
 "topE": [
 [
-0.319,
+0.32,
 "2903351"
 ],
 [
-0.045,
+0.044,
 "2829800"
 ],
 [
@@ -392,7 +392,7 @@
 0.07,
 0.91,
 0.0,
-0.31
+0.3
 ],
 "score": 34.6
 },
@@ -431,7 +431,7 @@
 ],
 "topE": [
 [
-0.103,
+0.104,
 "2936837"
 ],
 [
@@ -456,7 +456,7 @@
 0.12,
 0.3,
 0.0,
-0.4
+0.39
 ],
 "score": 29.0
 },
@@ -517,7 +517,7 @@
 0.0,
 0.4
 ],
-"score": 26.4
+"score": 26.3
 },
 {
 "arxiv": "2611.35500",
@@ -968,7 +968,7 @@
 ],
 "topE": [
 [
-0.071,
+0.072,
 "2940838"
 ],
 [
@@ -989,7 +989,7 @@
 "parts": [
 0.45,
 0.02,
-0.2,
+0.21,
 0.5,
 0.0
 ],
@@ -1031,7 +1031,7 @@
 ],
 "topE": [
 [
-0.063,
+0.064,
 "2686882"
 ],
 [
@@ -1150,7 +1150,7 @@
 "2013947"
 ],
 [
-0.034,
+0.032,
 "3227657"
 ],
 [
@@ -1266,15 +1266,15 @@
 "topE": [
 [
 0.029,
-"3206672"
-],
-[
-0.029,
 "2829800"
 ],
 [
+0.027,
+"3206672"
+],
+[
 0.016,
-"2664140"
+"3193100"
 ]
 ],
 "isme": false,
@@ -1288,7 +1288,7 @@
 0.0,
 0.0
 ],
-"score": 18.2
+"score": 18.1
 },
 {
 "arxiv": "2611.36241",
@@ -1354,62 +1354,6 @@
 "score": 16.9
 },
 {
-"arxiv": "2611.36507",
-"section": "new",
-"recid": "3234543",
-"src": "INSPIRE",
-"nref": 31,
-"title": "Searching for the pseudoscalar glueball with fractional determinants",
-"authors": [
-"Francesco Giacosa"
-],
-"abstract": "The pseudoscalar glueball is closely linked to the axial anomaly, making its decays a natural place to study anomalous meson interactions. After a brief account of the search and of the BESIII evidence for $X(2370)$, I discuss the determinant interaction and its recent extension (arXiv:2610.00484) to fractional powers of the normalized determinant phase. The emphasis is on the connection between the gluonic vacuum and hadronic decays, and on the opportunities opened by the new experimental results and this new class of anomalous interactions.",
-"citR": [],
-"citE": [
-"3193100"
-],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.02,
-"3227657"
-],
-[
-0.019,
-"3214449"
-],
-[
-0.018,
-"3206672"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.45,
-0.0,
-0.06,
-0.0,
-0.0
-],
-"score": 16.7
-},
-{
 "arxiv": "2611.36336",
 "section": "new",
 "recid": "3234520",
@@ -1447,11 +1391,11 @@
 ],
 [
 0.015,
-"3227657"
+"2817040"
 ],
 [
 0.015,
-"2817040"
+"1688995"
 ]
 ],
 "isme": false,
@@ -1462,6 +1406,62 @@
 0.45,
 0.0,
 0.06,
+0.0,
+0.0
+],
+"score": 16.6
+},
+{
+"arxiv": "2611.36507",
+"section": "new",
+"recid": "3234543",
+"src": "INSPIRE",
+"nref": 31,
+"title": "Searching for the pseudoscalar glueball with fractional determinants",
+"authors": [
+"Francesco Giacosa"
+],
+"abstract": "The pseudoscalar glueball is closely linked to the axial anomaly, making its decays a natural place to study anomalous meson interactions. After a brief account of the search and of the BESIII evidence for $X(2370)$, I discuss the determinant interaction and its recent extension (arXiv:2610.00484) to fractional powers of the normalized determinant phase. The emphasis is on the connection between the gluonic vacuum and hadronic decays, and on the opportunities opened by the new experimental results and this new class of anomalous interactions.",
+"citR": [],
+"citE": [
+"3193100"
+],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.018,
+"3227657"
+],
+[
+0.017,
+"2942840"
+],
+[
+0.017,
+"3214449"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.45,
+0.0,
+0.05,
 0.0,
 0.0
 ],
@@ -1519,7 +1519,7 @@
 "parts": [
 0.45,
 0.0,
-0.05,
+0.06,
 0.0,
 0.0
 ],
@@ -1563,11 +1563,11 @@
 "3178456"
 ],
 [
-0.012,
+0.011,
 "3227657"
 ],
 [
-0.012,
+0.01,
 "3214449"
 ]
 ],
@@ -1624,8 +1624,8 @@
 "3193100"
 ],
 [
-0.014,
-"3227657"
+0.013,
+"3220830"
 ]
 ],
 "isme": false,
@@ -1675,7 +1675,7 @@
 ],
 "topE": [
 [
-0.171,
+0.172,
 "3190827"
 ],
 [
@@ -1700,7 +1700,7 @@
 0.0,
 0.24
 ],
-"score": 15.3
+"score": 15.2
 },
 {
 "arxiv": "2611.36840",
@@ -1786,11 +1786,11 @@
 "1607572"
 ],
 [
-0.018,
+0.017,
 "1741056"
 ],
 [
-0.017,
+0.016,
 "1746620"
 ]
 ],
@@ -1819,7 +1819,7 @@
 0.1,
 0.31,
 0.0,
-0.33
+0.32
 ],
 "score": 13.0
 },
@@ -1872,11 +1872,11 @@
 "parts": [
 0.0,
 0.09,
-0.63,
+0.64,
 0.0,
 0.0
 ],
-"score": 12.2
+"score": 12.3
 },
 {
 "arxiv": "2611.35101",
@@ -1939,7 +1939,7 @@
 0.0,
 0.34
 ],
-"score": 9.9
+"score": 9.8
 },
 {
 "arxiv": "2611.36763",
@@ -2020,7 +2020,7 @@
 ],
 "topR": [
 [
-0.024,
+0.023,
 "2690106"
 ],
 [
@@ -2171,9 +2171,9 @@
 0.1,
 0.21,
 0.0,
-0.33
+0.32
 ],
-"score": 9.4
+"score": 9.3
 },
 {
 "arxiv": "2609.10668",
@@ -2191,7 +2191,7 @@
 "citE": [],
 "topR": [
 [
-0.01,
+0.009,
 "1854224"
 ],
 [
@@ -2213,7 +2213,7 @@
 "3201794"
 ],
 [
-0.019,
+0.018,
 "3227657"
 ]
 ],
@@ -2232,7 +2232,7 @@
 0.0,
 0.63
 ],
-"score": 8.2
+"score": 8.1
 },
 {
 "arxiv": "2611.35408",
@@ -2266,7 +2266,7 @@
 ],
 "topE": [
 [
-0.115,
+0.116,
 "3190827"
 ],
 [
@@ -2665,7 +2665,7 @@
 ],
 "topE": [
 [
-0.093,
+0.092,
 "1971314"
 ],
 [
@@ -2798,9 +2798,9 @@
 0.08,
 0.11,
 0.0,
-0.19
+0.2
 ],
-"score": 6.0
+"score": 6.1
 },
 {
 "arxiv": "2611.37924",
@@ -2849,7 +2849,7 @@
 "watch": [],
 "parts": [
 0.0,
-0.04,
+0.05,
 0.3,
 0.0,
 0.0
@@ -2909,7 +2909,7 @@
 0.02,
 0.17,
 0.0,
-0.26
+0.25
 ],
 "score": 5.8
 },
@@ -2945,7 +2945,7 @@
 ],
 "topE": [
 [
-0.059,
+0.06,
 "2703113"
 ],
 [
@@ -2953,7 +2953,7 @@
 "2697191"
 ],
 [
-0.048,
+0.049,
 "1863157"
 ]
 ],
@@ -3000,7 +3000,7 @@
 ],
 "topE": [
 [
-0.047,
+0.046,
 "2158000"
 ],
 [
@@ -3023,7 +3023,7 @@
 0.08,
 0.13,
 0.0,
-0.12
+0.11
 ],
 "score": 5.5
 },
@@ -3066,7 +3066,7 @@
 "2860403"
 ],
 [
-0.043,
+0.042,
 "2969254"
 ]
 ],
@@ -3329,11 +3329,11 @@
 "topR": [
 [
 0.005,
-"1455793"
+"1671831"
 ],
 [
 0.005,
-"1671831"
+"1455793"
 ],
 [
 0.0,
@@ -3746,7 +3746,7 @@
 "2693756"
 ],
 [
-0.015,
+0.016,
 "3122101"
 ],
 [
@@ -3967,7 +3967,7 @@
 ],
 "topE": [
 [
-0.022,
+0.021,
 "1976965"
 ],
 [
@@ -3990,7 +3990,7 @@
 0.0,
 0.07
 ],
-"score": 2.9
+"score": 2.8
 },
 {
 "arxiv": "2607.29618",
@@ -4079,7 +4079,7 @@
 ],
 "topE": [
 [
-0.05,
+0.049,
 "2828434"
 ],
 [
@@ -4184,7 +4184,7 @@
 "2859009"
 ],
 [
-0.004,
+0.003,
 "1741056"
 ]
 ],
@@ -4322,7 +4322,7 @@
 0.0,
 0.0
 ],
-"score": 2.4
+"score": 2.5
 },
 {
 "arxiv": "2611.36569",
@@ -4662,7 +4662,7 @@
 "watch": [],
 "parts": [
 0.0,
-0.02,
+0.01,
 0.08,
 0.0,
 0.0
@@ -4984,7 +4984,7 @@
 "1778129"
 ],
 [
-0.007,
+0.008,
 "2778553"
 ]
 ],
@@ -5061,60 +5061,6 @@
 "score": 1.1
 },
 {
-"arxiv": "2611.37678",
-"section": "cross",
-"recid": "3235412",
-"src": "INSPIRE",
-"nref": 53,
-"title": "Constraints on the mass of an axion-like field from parity-violating signal in the ACT DR6 polarization spectra",
-"authors": [
-"Debabrata Adak"
-],
-"abstract": "The polarization data of the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) show a hint of isotropic cosmic birefringence with a rotation angle $β\\simeq0.2^\\circ $. If the rotation is caused by an axion-like field coupled to photons, the angle can change during recombination, depending on how the field evolves. The shape of the parity-odd $EB$ and $TB$ power spectra then depends on the field mass $m_φ$, which the data can therefore constrain. We compute the lensed $EB$ and $TB$ spectra for a quadratic potential with a modified Boltzmann code that follows the time-dependent rotation along the line of sight, for 216 masses in $-30\\le\\log_{10}(m_φ/{\\rm eV})\\le-26.5$. Using these spectra as templates in the Minami--Komatsu estimator, we fit the ACT DR6 cross-array-band $EB$ and $TB$ power spectra for the initial rotation angle together with polarization miscalibration angles constrained by priors from the ACT optics model. In the light-mass limit we recover the constant-angle result, $β=0.204^\\circ\\pm0.058^\\circ$. Masses $\\log_{10}(m_φ/{\\rm eV})\\lesssim-28.5$ cannot be distinguished from a constant rotation. For larger masses the minimum $χ^2$ oscillates with the phase of the field at recombination, and masses for which the field crosses zero during recombination are disfavored by $Δχ^2\\simeq5$--$6$. In a Bayesian analysis, the marginal posterior excludes $\\log_{10}(m_φ/{\\rm eV})\\in[-27.96,-27.74]$, $[-27.59,-27.45]$, $[-27.38,-27.27]$, and $[-27.24,-26.5]$ at 95% confidence. Marginalizing over the $Λ$CDM parameters does not change these intervals. The three narrow windows between them, centered at $\\log_{10}(m_φ/{\\rm eV})\\simeq-27.70$, $-27.42$, and $-27.26$, fit the data as well as a constant rotation. This pattern agrees with that found from Planck data.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.025,
-"2963992"
-],
-[
-0.017,
-"2751074"
-],
-[
-0.017,
-"3090323"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.07,
-0.0,
-0.0
-],
-"score": 1.1
-},
-{
 "arxiv": "2608.05752",
 "section": "replacement",
 "recid": "3188145",
@@ -5170,6 +5116,60 @@
 0.0
 ],
 "score": 1.1
+},
+{
+"arxiv": "2611.37678",
+"section": "cross",
+"recid": "3235412",
+"src": "INSPIRE",
+"nref": 53,
+"title": "Constraints on the mass of an axion-like field from parity-violating signal in the ACT DR6 polarization spectra",
+"authors": [
+"Debabrata Adak"
+],
+"abstract": "The polarization data of the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) show a hint of isotropic cosmic birefringence with a rotation angle $β\\simeq0.2^\\circ $. If the rotation is caused by an axion-like field coupled to photons, the angle can change during recombination, depending on how the field evolves. The shape of the parity-odd $EB$ and $TB$ power spectra then depends on the field mass $m_φ$, which the data can therefore constrain. We compute the lensed $EB$ and $TB$ spectra for a quadratic potential with a modified Boltzmann code that follows the time-dependent rotation along the line of sight, for 216 masses in $-30\\le\\log_{10}(m_φ/{\\rm eV})\\le-26.5$. Using these spectra as templates in the Minami--Komatsu estimator, we fit the ACT DR6 cross-array-band $EB$ and $TB$ power spectra for the initial rotation angle together with polarization miscalibration angles constrained by priors from the ACT optics model. In the light-mass limit we recover the constant-angle result, $β=0.204^\\circ\\pm0.058^\\circ$. Masses $\\log_{10}(m_φ/{\\rm eV})\\lesssim-28.5$ cannot be distinguished from a constant rotation. For larger masses the minimum $χ^2$ oscillates with the phase of the field at recombination, and masses for which the field crosses zero during recombination are disfavored by $Δχ^2\\simeq5$--$6$. In a Bayesian analysis, the marginal posterior excludes $\\log_{10}(m_φ/{\\rm eV})\\in[-27.96,-27.74]$, $[-27.59,-27.45]$, $[-27.38,-27.27]$, and $[-27.24,-26.5]$ at 95% confidence. Marginalizing over the $Λ$CDM parameters does not change these intervals. The three narrow windows between them, centered at $\\log_{10}(m_φ/{\\rm eV})\\simeq-27.70$, $-27.42$, and $-27.26$, fit the data as well as a constant rotation. This pattern agrees with that found from Planck data.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.024,
+"2963992"
+],
+[
+0.017,
+"2751074"
+],
+[
+0.016,
+"3090323"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+0.0
+],
+"score": 1.0
 },
 {
 "arxiv": "2611.35305",
@@ -5652,8 +5652,8 @@
 "2824738"
 ],
 [
-0.014,
-"2817040"
+0.015,
+"3233342"
 ]
 ],
 "isme": false,
@@ -5818,7 +5818,7 @@
 ],
 "topE": [
 [
-0.016,
+0.015,
 "2824738"
 ],
 [
@@ -5826,7 +5826,7 @@
 "2946993"
 ],
 [
-0.012,
+0.011,
 "2878308"
 ]
 ],
