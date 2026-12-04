@@ -13,8 +13,8 @@
 "abstract": "Motivated by the $2.6σ$ high-energy recoil event recently reported by the LUX-ZEPLIN (LZ) Collaboration, we consider an endothermic $Z^\\prime$-portal Majorana dark matter framework and discuss the complementarity between the LZ event and LHC searches for a $Z^\\prime$ resonance. As a concrete realization, we consider a gauged U(1) ${B-L}$ extension of the Standard Model. The phenomenology of the framework is essentially controlled by two free parameters: the U(1) ${B-L}$ gauge coupling $g_{BL}$ and the $Z^\\prime$ boson mass $m_{Z^\\prime}$. For a fixed $m_{Z^\\prime}$, the observed dark matter abundance requires the dark matter mass to be near the $Z^\\prime$ resonance, $m_{\\rm DM} \\sim m_{Z^\\prime}/2$, and sets a lower bound on $g_{BL}$. Complementarily, LHC searches for a $Z^\\prime$ resonance set an upper bound on $g_{BL}$. The parameter space allowed by the dark matter abundance and LHC constraints can account for the recent LZ event. The synergy between future $Z^\\prime$ resonance searches at the High-Luminosity LHC and the LZ experiment may provide a test of this framework.",
 "citR": [],
 "citE": [
-"3202840",
-"3201080"
+"3201080",
+"3202840"
 ],
 "topR": [
 [
@@ -62,7 +62,7 @@
 "section": "cross",
 "recid": "3236335",
 "src": "INSPIRE",
-"nref": 66,
+"nref": 77,
 "title": "Projected Sensitivity to Lepton Flavor Violating Axions at MACE",
 "authors": [
 "Guihao Lu",
@@ -78,30 +78,30 @@
 ],
 "topR": [
 [
-0.069,
+0.064,
 "452755"
 ],
 [
-0.041,
+0.037,
 "468209"
 ],
 [
-0.034,
+0.031,
 "1607572"
 ]
 ],
 "topE": [
 [
-0.156,
+0.171,
 "2654052"
 ],
 [
-0.101,
-"2872550"
+0.121,
+"2623114"
 ],
 [
-0.08,
-"2931725"
+0.101,
+"3233342"
 ]
 ],
 "isme": false,
@@ -112,12 +112,12 @@
 "watch": [],
 "parts": [
 0.45,
-0.2,
-0.45,
+0.19,
+0.49,
 0.0,
 0.37
 ],
-"score": 32.2
+"score": 32.4
 },
 {
 "arxiv": "2612.00669",
