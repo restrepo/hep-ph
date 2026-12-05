@@ -17,8 +17,8 @@
 ],
 "citE": [
 "3201080",
-"3201794",
 "3154793",
+"3201794",
 "1862804",
 "1268669",
 "1607799"
@@ -169,15 +169,15 @@
 ],
 "topE": [
 [
-0.169,
+0.167,
 "3121627"
 ],
 [
-0.123,
+0.121,
 "3154793"
 ],
 [
-0.11,
+0.109,
 "2701993"
 ]
 ],
@@ -197,7 +197,7 @@
 0.0,
 0.76
 ],
-"score": 41.1
+"score": 41.0
 },
 {
 "arxiv": "2609.06571",
@@ -1378,7 +1378,7 @@
 "section": "replacement",
 "recid": "3182238",
 "src": "INSPIRE",
-"nref": 35,
+"nref": 33,
 "title": "A method for energy and radius reconstruction with simulated charge information in a ton-scale liquid scintillator detector like the Taishan antineutrino observatory",
 "authors": [
 "Randhir Singh",
