@@ -1,8 +1,64 @@
 [
  {
+  "date": "2026-12-08",
+  "page": "hep-ph-2026-12-08.html",
+  "built": "2026-12-08",
+  "code": "fe3c41287942",
+  "nlist": 116,
+  "nrel": 29,
+  "top": [
+   {
+    "arxiv": "2511.21520",
+    "title": "Freeze-in at Low Reheating and Direct Detection of Fermion Dark Matter",
+    "score": 44.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2611.33862",
+    "title": "Origin of flavour cancellations in thermal leptogenesis",
+    "score": 30.9,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2609.04175",
+    "title": "Confronting the Higgsino Interpretation of the LZ Event with the High-Energy Sideband",
+    "score": 29.0,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "page": "hep-ph-2026-12-07.html",
+  "built": "2026-12-08",
+  "code": "fe3c41287942",
+  "nlist": 71,
+  "nrel": 20,
+  "top": [
+   {
+    "arxiv": "2609.03648",
+    "title": "Light Leptoquarks in a Dark Sector: Scalar Dark Matter, Neutrino Mass, and Collider Signatures",
+    "score": 61.3,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2603.08625",
+    "title": "Cobimaximal mixing pattern from a $Δ(27)$ inverse seesaw model",
+    "score": 55.5,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.07679",
+    "title": "Neutrino Magnetic Moments from the Next Supernova in Future Xenon Detectors",
+    "score": 48.3,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "page": "hep-ph-2026-12-04.html",
-  "built": "2026-12-05",
+  "built": "2026-12-08",
   "code": "fe3c41287942",
   "nlist": 83,
   "nrel": 20,
