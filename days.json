@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-09",
+  "page": "hep-ph-2026-12-09.html",
+  "built": "2026-12-09",
+  "code": "fe3c41287942",
+  "nlist": 77,
+  "nrel": 17,
+  "top": [
+   {
+    "arxiv": "2608.06957",
+    "title": "Probing dark matter through charged Higgs pair production at future multi-TeV muon colliders: A machine-learning analysis",
+    "score": 66.0,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.13585",
+    "title": "A Covariance Matrix Approach to the CONUS+ Run 2 CE$ν$NS Data: Standard Model Tests and New Physics Constraints",
+    "score": 44.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.12540",
+    "title": "Neutral fermion dark matter in the extension of LRSM with three fermion triplets",
+    "score": 39.1,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "page": "hep-ph-2026-12-08.html",
-  "built": "2026-12-08",
+  "built": "2026-12-09",
   "code": "fe3c41287942",
   "nlist": 116,
   "nrel": 29,
@@ -14,15 +42,15 @@
     "section": "replacement"
    },
    {
+    "arxiv": "2612.11475",
+    "title": "Dark matter as an isopartner of normal matter",
+    "score": 39.3,
+    "section": "new"
+   },
+   {
     "arxiv": "2611.33862",
     "title": "Origin of flavour cancellations in thermal leptogenesis",
     "score": 30.9,
-    "section": "replacement"
-   },
-   {
-    "arxiv": "2609.04175",
-    "title": "Confronting the Higgsino Interpretation of the LZ Event with the High-Energy Sideband",
-    "score": 29.0,
     "section": "replacement"
    }
   ]
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-07",
   "page": "hep-ph-2026-12-07.html",
-  "built": "2026-12-08",
+  "built": "2026-12-09",
   "code": "fe3c41287942",
   "nlist": 71,
   "nrel": 20,
