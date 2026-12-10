@@ -14,8 +14,8 @@
 "citR": [],
 "citE": [
 "2962467",
-"1990302",
-"1862649"
+"1862649",
+"1990302"
 ],
 "topR": [
 [
@@ -2932,67 +2932,6 @@
 "score": 4.1
 },
 {
-"arxiv": "2610.22346",
-"section": "cross",
-"recid": "3239576",
-"src": "INSPIRE",
-"nref": 107,
-"title": "Design and projected sensitivity of a spinor Bose-Einstein condensate comagnetometer for monopole-dipole searches",
-"authors": [
-"Wenjing Zhou",
-"Bertran Soria Pastor",
-"Marek Kopciuch",
-"Zoi Sargianni",
-"Sara Pancaldi",
-"Aleksandra Sierant",
-"Diego Blas",
-"Morgan W. Mitchell"
-],
-"abstract": "Light spin-zero bosons with scalar and pseudoscalar couplings mediate a parity- and time-reversal-violating monopole-dipole interaction between unpolarized nucleons $N$ and the spins of polarized fermions $X$. This Yukawa-like potential has strength $|g_s^N g_p^X|$ and range $λ$, the reduced Compton wavelength of the boson. For proton spins, this interaction has been probed directly with meter-scale and larger source-spin separations using alkali vapors, and with angstrom-scale ones in molecules. Between these scales, laboratory limits come mostly from neutron-dominated nuclei, through nuclear-spin models. A single-domain $^{87}$Rb spinor Bose-Einstein condensate (SBEC) allows a direct search with the source only tens of micrometers away, with a sensitivity well beyond both molecular searches and neutron-inferred limits. We describe the design of a $^{87}$Rb spinor condensate comagnetometer, whose $F=1$ and $F=2$ hyperfine manifolds naturally provide co-located spin-precession magnetometers. We review how one- and two-body effects govern the stability, lifetime and spin dynamics of the condensate, and what this implies for the comagnetometer. We then project its statistical sensitivity for achievable atom numbers, cycle times, trap geometries and magnetic environment. With a bismuth germanate source mass $50\\,μ$m from the atoms, one week of acquisition would test $|g_s^N g_p^p|$ to $2\\times10^{-22}$ with demonstrated comagnetometer readout sensitivity and to $3\\times10^{-24}$ at the projection-noise limit ($λ=100\\,μ$m, 95% confidence level), more than three and five orders of magnitude, respectively, below existing laboratory limits. The improvement spans boson masses of 0.3-50 meV$/c^2$ and 0.09-70 meV$/c^2$, respectively.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.025,
-"1607572"
-],
-[
-0.019,
-"2855387"
-],
-[
-0.011,
-"1663960"
-]
-],
-"topE": [
-[
-0.042,
-"1955022"
-],
-[
-0.037,
-"1863157"
-],
-[
-0.036,
-"2703113"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.08,
-0.12,
-0.0,
-0.0
-],
-"score": 4.1
-},
-{
 "arxiv": "2606.27775",
 "section": "replacement",
 "recid": "3174143",
@@ -3161,6 +3100,67 @@
 0.0
 ],
 "score": 3.8
+},
+{
+"arxiv": "2610.22346",
+"section": "cross",
+"recid": "3239576",
+"src": "INSPIRE",
+"nref": 139,
+"title": "Design and projected sensitivity of a spinor Bose-Einstein condensate comagnetometer for monopole-dipole searches",
+"authors": [
+"Wenjing Zhou",
+"Bertran Soria Pastor",
+"Marek Kopciuch",
+"Zoi Sargianni",
+"Sara Pancaldi",
+"Aleksandra Sierant",
+"Diego Blas",
+"Morgan W. Mitchell"
+],
+"abstract": "Light spin-zero bosons with scalar and pseudoscalar couplings mediate a parity- and time-reversal-violating monopole-dipole interaction between unpolarized nucleons $N$ and the spins of polarized fermions $X$. This Yukawa-like potential has strength $|g_s^N g_p^X|$ and range $λ$, the reduced Compton wavelength of the boson. For proton spins, this interaction has been probed directly with meter-scale and larger source-spin separations using alkali vapors, and with angstrom-scale ones in molecules. Between these scales, laboratory limits come mostly from neutron-dominated nuclei, through nuclear-spin models. A single-domain $^{87}$Rb spinor Bose-Einstein condensate (SBEC) allows a direct search with the source only tens of micrometers away, with a sensitivity well beyond both molecular searches and neutron-inferred limits. We describe the design of a $^{87}$Rb spinor condensate comagnetometer, whose $F=1$ and $F=2$ hyperfine manifolds naturally provide co-located spin-precession magnetometers. We review how one- and two-body effects govern the stability, lifetime and spin dynamics of the condensate, and what this implies for the comagnetometer. We then project its statistical sensitivity for achievable atom numbers, cycle times, trap geometries and magnetic environment. With a bismuth germanate source mass $50\\,μ$m from the atoms, one week of acquisition would test $|g_s^N g_p^p|$ to $2\\times10^{-22}$ with demonstrated comagnetometer readout sensitivity and to $3\\times10^{-24}$ at the projection-noise limit ($λ=100\\,μ$m, 95% confidence level), more than three and five orders of magnitude, respectively, below existing laboratory limits. The improvement spans boson masses of 0.3-50 meV$/c^2$ and 0.09-70 meV$/c^2$, respectively.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.023,
+"1607572"
+],
+[
+0.017,
+"2855387"
+],
+[
+0.01,
+"1663960"
+]
+],
+"topE": [
+[
+0.038,
+"1955022"
+],
+[
+0.035,
+"3088651"
+],
+[
+0.033,
+"1863157"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.07,
+0.11,
+0.0,
+0.0
+],
+"score": 3.7
 },
 {
 "arxiv": "2612.10654",

@@ -1483,7 +1483,7 @@
 "section": "replacement",
 "recid": "3180990",
 "src": "INSPIRE",
-"nref": 237,
+"nref": 244,
 "title": "Radiative corrections in neutral-current (anti)neutrino elastic scattering at $\\text{GeV}$ energies I: Nucleon targets",
 "authors": [
 "Yi Chen",
@@ -1501,12 +1501,12 @@
 "2855387"
 ],
 [
-0.01,
+0.009,
 "1708009"
 ],
 [
-0.007,
-"1854224"
+0.008,
+"1455793"
 ]
 ],
 "topE": [
@@ -1515,12 +1515,12 @@
 "2762109"
 ],
 [
-0.055,
+0.054,
 "2909343"
 ],
 [
-0.05,
-"2815911"
+0.053,
+"2102705"
 ]
 ],
 "isme": false,
@@ -1529,7 +1529,7 @@
 "watch": [],
 "parts": [
 0.06,
-0.03,
+0.04,
 0.2,
 0.0,
 0.0
