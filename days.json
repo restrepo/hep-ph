@@ -5,7 +5,7 @@
   "built": "2026-12-11",
   "code": "fe3c41287942",
   "nlist": 94,
-  "nrel": 20,
+  "nrel": 21,
   "top": [
    {
     "arxiv": "2612.15585",
@@ -22,7 +22,7 @@
    {
     "arxiv": "2612.15834",
     "title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes",
-    "score": 30.9,
+    "score": 30.6,
     "section": "new"
    }
   ]
