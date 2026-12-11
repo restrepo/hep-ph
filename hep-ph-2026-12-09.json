@@ -15,11 +15,11 @@
 "1627633"
 ],
 "citE": [
-"2065775",
 "2628447",
+"2065775",
 "1674879",
-"1445014",
 "1489221",
+"1445014",
 "1501489",
 "2817040"
 ],
@@ -39,15 +39,15 @@
 ],
 "topE": [
 [
-0.964,
+1.0,
 "3188716"
 ],
 [
-0.286,
+0.287,
 "1841592"
 ],
 [
-0.234,
+0.235,
 "2628447"
 ]
 ],
@@ -63,9 +63,9 @@
 0.32,
 1,
 0.0,
-0.67
+0.66
 ],
-"score": 66.0
+"score": 65.9
 },
 {
 "arxiv": "2612.13585",
@@ -104,7 +104,7 @@
 ],
 "topE": [
 [
-0.216,
+0.215,
 "2085162"
 ],
 [
@@ -123,11 +123,11 @@
 "parts": [
 0.95,
 0.05,
-0.62,
+0.61,
 0.0,
 0.0
 ],
-"score": 44.1
+"score": 44.0
 },
 {
 "arxiv": "2612.12540",
@@ -153,7 +153,7 @@
 ],
 "topR": [
 [
-0.089,
+0.09,
 "1518959"
 ],
 [
@@ -167,11 +167,11 @@
 ],
 "topE": [
 [
-0.154,
+0.155,
 "2752444"
 ],
 [
-0.097,
+0.098,
 "3128103"
 ],
 [
@@ -195,7 +195,7 @@
 0.0,
 0.77
 ],
-"score": 39.1
+"score": 39.2
 },
 {
 "arxiv": "2612.13657",
@@ -219,7 +219,7 @@
 ],
 "topR": [
 [
-0.019,
+0.018,
 "1627633"
 ],
 [
@@ -292,11 +292,11 @@
 ],
 "topE": [
 [
-0.474,
+0.446,
 "3202840"
 ],
 [
-0.223,
+0.224,
 "3201080"
 ],
 [
@@ -536,8 +536,8 @@
 "2940838"
 ],
 [
-0.019,
-"3227657"
+0.027,
+"3237429"
 ]
 ],
 "isme": false,
@@ -595,8 +595,8 @@
 "1862925"
 ],
 [
-0.015,
-"2785325"
+0.017,
+"3237429"
 ]
 ],
 "isme": false,
@@ -766,16 +766,16 @@
 ],
 "topE": [
 [
+0.028,
+"3237429"
+],
+[
 0.027,
 "3193100"
 ],
 [
 0.013,
 "2817040"
-],
-[
-0.012,
-"1796007"
 ]
 ],
 "isme": false,
@@ -831,7 +831,7 @@
 ],
 [
 0.016,
-"3193100"
+"3237429"
 ]
 ],
 "isme": false,
@@ -885,12 +885,12 @@
 "1494411"
 ],
 [
-0.012,
-"2817040"
+0.016,
+"3237429"
 ],
 [
 0.012,
-"3193100"
+"2817040"
 ]
 ],
 "isme": false,
@@ -946,7 +946,7 @@
 "2918610"
 ],
 [
-0.066,
+0.065,
 "1605577"
 ]
 ],
@@ -958,12 +958,12 @@
 "watch": [],
 "parts": [
 0.0,
-0.14,
+0.13,
 0.28,
 0.0,
 0.37
 ],
-"score": 12.0
+"score": 11.9
 },
 {
 "arxiv": "2612.12731",
@@ -994,7 +994,7 @@
 ],
 "topE": [
 [
-0.131,
+0.129,
 "3233342"
 ],
 [
@@ -1017,7 +1017,7 @@
 0.05,
 0.37,
 0.0,
-0.32
+0.33
 ],
 "score": 10.4
 },
@@ -1042,7 +1042,7 @@
 "1607572"
 ],
 [
-0.034,
+0.033,
 "2855387"
 ],
 [
@@ -1163,7 +1163,7 @@
 "1455793"
 ],
 [
-0.027,
+0.026,
 "1627633"
 ],
 [
@@ -1472,7 +1472,7 @@
 "parts": [
 0.0,
 0.08,
-0.26,
+0.25,
 0.0,
 0.0
 ],
@@ -1511,7 +1511,7 @@
 ],
 "topE": [
 [
-0.071,
+0.07,
 "2762109"
 ],
 [
@@ -2019,61 +2019,6 @@
 "score": 5.4
 },
 {
-"arxiv": "2612.13400",
-"section": "new",
-"recid": "3239938",
-"src": "INSPIRE",
-"nref": 107,
-"title": "Promptly decaying photon-coupled axion-like particles at the Electron-Ion Collider",
-"authors": [
-"Monica Leys",
-"Keping Xie"
-],
-"abstract": "We investigate the prospects for searching for axion-like particles (ALPs) coupled to photons at the Electron-Ion Collider (EIC) to be built at Brookhaven National Laboratory, in both electron-proton and electron-ion collisions. We pursue two complementary strategies. The first exploits coherent electron-ion and elastic electron-proton scattering, in which the beam ion or proton remains intact and the diphoton resonance is accompanied by little hadronic activity at the primary vertex; the coherent nuclear channel further benefits from the $Z^2$ enhancement of the nuclear photon flux. We simulate the irreducible light-by-light and double bremsstrahlung backgrounds and develop a boosted decision tree analysis that suppresses the double bremsstrahlung background by up to three orders of magnitude in the simulated samples while retaining an order-one signal efficiency. The second strategy targets incoherent and deep inelastic production, which is subject to larger backgrounds but provides an independent probe. We find that the EIC can explore currently unconstrained photon-coupled ALP parameter space over the mass range $0.1$-$100$ GeV. At the assumed luminosities, coherent electron-lead scattering gives the strongest projected reach for $m_a\\lesssim30$ GeV, while elastic electron-proton scattering reaches smaller couplings at higher masses. As a byproduct, we compare form factors and collinear photon parton distribution functions (PDFs) as descriptions of photon-initiated scattering from nuclei and protons, and provide references for the corresponding Monte Carlo tools and photon PDF grids.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.024,
-"1607572"
-],
-[
-0.011,
-"1615477"
-],
-[
-0.01,
-"1663960"
-]
-],
-"topE": [
-[
-0.069,
-"1843058"
-],
-[
-0.066,
-"3233342"
-],
-[
-0.046,
-"1955022"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.07,
-0.2,
-0.0,
-0.0
-],
-"score": 5.0
-},
-{
 "arxiv": "2604.16691",
 "section": "replacement",
 "recid": "3147051",
@@ -2193,6 +2138,61 @@
 "score": 5.0
 },
 {
+"arxiv": "2612.13400",
+"section": "new",
+"recid": "3239938",
+"src": "INSPIRE",
+"nref": 107,
+"title": "Promptly decaying photon-coupled axion-like particles at the Electron-Ion Collider",
+"authors": [
+"Monica Leys",
+"Keping Xie"
+],
+"abstract": "We investigate the prospects for searching for axion-like particles (ALPs) coupled to photons at the Electron-Ion Collider (EIC) to be built at Brookhaven National Laboratory, in both electron-proton and electron-ion collisions. We pursue two complementary strategies. The first exploits coherent electron-ion and elastic electron-proton scattering, in which the beam ion or proton remains intact and the diphoton resonance is accompanied by little hadronic activity at the primary vertex; the coherent nuclear channel further benefits from the $Z^2$ enhancement of the nuclear photon flux. We simulate the irreducible light-by-light and double bremsstrahlung backgrounds and develop a boosted decision tree analysis that suppresses the double bremsstrahlung background by up to three orders of magnitude in the simulated samples while retaining an order-one signal efficiency. The second strategy targets incoherent and deep inelastic production, which is subject to larger backgrounds but provides an independent probe. We find that the EIC can explore currently unconstrained photon-coupled ALP parameter space over the mass range $0.1$-$100$ GeV. At the assumed luminosities, coherent electron-lead scattering gives the strongest projected reach for $m_a\\lesssim30$ GeV, while elastic electron-proton scattering reaches smaller couplings at higher masses. As a byproduct, we compare form factors and collinear photon parton distribution functions (PDFs) as descriptions of photon-initiated scattering from nuclei and protons, and provide references for the corresponding Monte Carlo tools and photon PDF grids.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.024,
+"1607572"
+],
+[
+0.01,
+"1615477"
+],
+[
+0.01,
+"1663960"
+]
+],
+"topE": [
+[
+0.068,
+"1843058"
+],
+[
+0.065,
+"3233342"
+],
+[
+0.046,
+"1955022"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.07,
+0.19,
+0.0,
+0.0
+],
+"score": 4.9
+},
+{
 "arxiv": "2611.17402",
 "section": "replacement",
 "recid": "3228655",
@@ -2290,8 +2290,8 @@
 "2011852"
 ],
 [
-0.018,
-"2068399"
+0.019,
+"3237429"
 ]
 ],
 "isme": false,
@@ -2456,7 +2456,7 @@
 "2051195"
 ],
 [
-0.014,
+0.013,
 "2932612"
 ]
 ],
@@ -2617,11 +2617,11 @@
 "topE": [
 [
 0.066,
-"2829800"
+"1857809"
 ],
 [
 0.066,
-"1857809"
+"2829800"
 ],
 [
 0.047,
@@ -3058,7 +3058,7 @@
 "citE": [],
 "topR": [
 [
-0.009,
+0.008,
 "1455793"
 ],
 [
@@ -3129,7 +3129,7 @@
 ],
 "topE": [
 [
-0.039,
+0.04,
 "2817040"
 ],
 [
@@ -3637,7 +3637,7 @@
 "2808396"
 ],
 [
-0.009,
+0.008,
 "1674879"
 ]
 ],
@@ -3993,6 +3993,61 @@
 "score": 0.8
 },
 {
+"arxiv": "2612.13411",
+"section": "new",
+"recid": "3239873",
+"src": "INSPIRE",
+"nref": 57,
+"title": "Zero Momentum mode in gauge theories and QCD temperature",
+"authors": [
+"Giulia Pancheri",
+"Yogendra N. Srivastava"
+],
+"abstract": "We revisit soft photon resummation in QED and use a semi-classical formalism developed by Bruno Touschek which allows to separate zero momentum modes. We examine their existence on boundary conditions, and consider three different cases: QED interactions for two cases when the photon probes matter and an extension to QCD to obtain the transverse momentum distribution of soft gluons in hadronic collisions. An ansatz for the zero momentum mode in QCD as being at the origin of the forward peak in proton- proton scattering is presented.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.015,
+"894956"
+],
+[
+0.007,
+"2817040"
+],
+[
+0.006,
+"813721"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.7
+},
+{
 "arxiv": "2612.13692",
 "section": "new",
 "recid": "3239963",
@@ -4149,61 +4204,6 @@
 [
 0.007,
 "3193100"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.04,
-0.0,
-0.0
-],
-"score": 0.6
-},
-{
-"arxiv": "2612.13411",
-"section": "new",
-"recid": "3239873",
-"src": "INSPIRE",
-"nref": 57,
-"title": "Zero Momentum mode in gauge theories and QCD temperature",
-"authors": [
-"Giulia Pancheri",
-"Yogendra N. Srivastava"
-],
-"abstract": "We revisit soft photon resummation in QED and use a semi-classical formalism developed by Bruno Touschek which allows to separate zero momentum modes. We examine their existence on boundary conditions, and consider three different cases: QED interactions for two cases when the photon probes matter and an extension to QCD to obtain the transverse momentum distribution of soft gluons in hadronic collisions. An ansatz for the zero momentum mode in QCD as being at the origin of the forward peak in proton- proton scattering is presented.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.015,
-"894956"
-],
-[
-0.007,
-"2817040"
-],
-[
-0.006,
-"813721"
 ]
 ],
 "isme": false,

@@ -93,7 +93,7 @@
 ],
 "topE": [
 [
-0.149,
+0.15,
 "2775441"
 ],
 [
@@ -114,7 +114,7 @@
 0.09,
 0.43,
 0.0,
-0.12
+0.11
 ],
 "score": 34.8
 },
@@ -136,7 +136,7 @@
 ],
 "topR": [
 [
-0.02,
+0.019,
 "1746620"
 ],
 [
@@ -144,13 +144,13 @@
 "2859009"
 ],
 [
-0.019,
+0.018,
 "1741056"
 ]
 ],
 "topE": [
 [
-0.285,
+0.287,
 "3202840"
 ],
 [
@@ -158,7 +158,7 @@
 "3201080"
 ],
 [
-0.067,
+0.066,
 "1862804"
 ]
 ],
@@ -170,12 +170,12 @@
 "watch": [],
 "parts": [
 0.45,
-0.07,
-0.81,
+0.06,
+0.82,
 0.0,
 0.24
 ],
-"score": 32.3
+"score": 32.4
 },
 {
 "arxiv": "2612.13821",
@@ -277,7 +277,7 @@
 "3203506"
 ],
 [
-0.042,
+0.043,
 "2664549"
 ],
 [
@@ -382,7 +382,7 @@
 ],
 "topR": [
 [
-0.076,
+0.077,
 "1708009"
 ],
 [
@@ -453,7 +453,7 @@
 ],
 "topE": [
 [
-0.071,
+0.072,
 "2664549"
 ],
 [
@@ -519,7 +519,7 @@
 "3083722"
 ],
 [
-0.044,
+0.043,
 "3214449"
 ]
 ],
@@ -532,7 +532,7 @@
 0.03,
 0.17,
 0.0,
-0.09
+0.08
 ],
 "score": 20.2
 },
@@ -572,12 +572,12 @@
 "2697191"
 ],
 [
-0.019,
-"3227657"
+0.018,
+"3237429"
 ],
 [
-0.016,
-"2875244"
+0.018,
+"3227657"
 ]
 ],
 "isme": false,
@@ -593,7 +593,7 @@
 0.0,
 0.24
 ],
-"score": 19.8
+"score": 19.7
 },
 {
 "arxiv": "2612.13866",
@@ -985,12 +985,12 @@
 "3073459"
 ],
 [
-0.014,
-"2790921"
+0.015,
+"3237429"
 ],
 [
-0.013,
-"1986767"
+0.014,
+"2790921"
 ]
 ],
 "isme": false,
@@ -1039,16 +1039,16 @@
 ],
 "topE": [
 [
+0.013,
+"3237429"
+],
+[
 0.009,
 "3227657"
 ],
 [
-0.009,
-"3214449"
-],
-[
 0.008,
-"3206672"
+"3214449"
 ]
 ],
 "isme": false,
@@ -1058,11 +1058,11 @@
 "parts": [
 0.45,
 0.0,
-0.03,
+0.04,
 0.0,
 0.0
 ],
-"score": 16.2
+"score": 16.4
 },
 {
 "arxiv": "2612.14546",
@@ -1111,8 +1111,8 @@
 "coauthors": [],
 "topics": [
 "dark matter candidate",
-"indirect detection",
 "relic abundance",
+"indirect detection",
 "direct detection"
 ],
 "watch": [],
@@ -1121,9 +1121,9 @@
 0.13,
 0.34,
 0.0,
-0.68
+0.67
 ],
-"score": 15.7
+"score": 15.6
 },
 {
 "arxiv": "2612.14456",
@@ -1461,7 +1461,7 @@
 "2062672"
 ],
 [
-0.045,
+0.046,
 "2762109"
 ]
 ],
@@ -1722,7 +1722,7 @@
 "citE": [],
 "topR": [
 [
-0.025,
+0.024,
 "1455793"
 ],
 [
@@ -1811,7 +1811,7 @@
 0.08,
 0.12,
 0.0,
-0.14
+0.13
 ],
 "score": 5.6
 },
@@ -1908,7 +1908,7 @@
 "2890702"
 ],
 [
-0.026,
+0.025,
 "1399202"
 ],
 [
@@ -2215,63 +2215,6 @@
 "score": 4.6
 },
 {
-"arxiv": "2605.11747",
-"section": "replacement",
-"recid": "3154705",
-"src": "INSPIRE",
-"nref": 76,
-"title": "SMEFT everywhere: a NLO study of $\\boldsymbol{pp \\to t\\bar{t}H}$ with decaying tops",
-"authors": [
-"Giuseppe Bevilacqua",
-"Minos Reinartz",
-"Johannes Welter",
-"Malgorzata Worek"
-],
-"abstract": "We present the computation of the next-to-leading order QCD corrections to the $pp\\to t\\bar{t} H+X$ process in the di-lepton channel at the LHC, including relevant dimension-6 operators $({\\cal O}_{tφ}, \\, {\\cal O}_{φG},\\, {\\cal O}_{tG}, \\, {\\cal O}_{tW})$ from the Standard Model Effective Field Theory. In our studies, higher-order corrections and effective operators are consistently included in the production part of the process as well as in the top-quark decays. We perform a detailed study of linear, cross, and quadratic contributions and their uncertainties, including renormalisation group effects. Our findings are presented at the integrated and differential cross-section level for the LHC Run III center-of-mass energy of $\\sqrt{s}=13.6$ TeV. Finally, we provide predictions for $pp\\to t\\bar{t} H+X$ with stable top quarks and compare them with the results in which top quarks are reconstructed from their decay products. We show that kinematic cuts, as well as higher-order effects and SMEFT operators in top-quark decays, are important and should be consistently considered together, because they have a significant impact on the shape of the standard observables measured for the $pp\\to t\\bar{t}H+X$ process at the LHC.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.014,
-"1615477"
-],
-[
-0.009,
-"1455793"
-],
-[
-0.009,
-"1671831"
-]
-],
-"topE": [
-[
-0.074,
-"2850123"
-],
-[
-0.044,
-"2830035"
-],
-[
-0.041,
-"1494411"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.04,
-0.21,
-0.0,
-0.0
-],
-"score": 4.5
-},
-{
 "arxiv": "2609.12568",
 "section": "replacement",
 "recid": "3202811",
@@ -2385,6 +2328,63 @@
 0.15,
 0.0,
 0.07
+],
+"score": 4.4
+},
+{
+"arxiv": "2605.11747",
+"section": "replacement",
+"recid": "3154705",
+"src": "INSPIRE",
+"nref": 76,
+"title": "SMEFT everywhere: a NLO study of $\\boldsymbol{pp \\to t\\bar{t}H}$ with decaying tops",
+"authors": [
+"Giuseppe Bevilacqua",
+"Minos Reinartz",
+"Johannes Welter",
+"Malgorzata Worek"
+],
+"abstract": "We present the computation of the next-to-leading order QCD corrections to the $pp\\to t\\bar{t} H+X$ process in the di-lepton channel at the LHC, including relevant dimension-6 operators $({\\cal O}_{tφ}, \\, {\\cal O}_{φG},\\, {\\cal O}_{tG}, \\, {\\cal O}_{tW})$ from the Standard Model Effective Field Theory. In our studies, higher-order corrections and effective operators are consistently included in the production part of the process as well as in the top-quark decays. We perform a detailed study of linear, cross, and quadratic contributions and their uncertainties, including renormalisation group effects. Our findings are presented at the integrated and differential cross-section level for the LHC Run III center-of-mass energy of $\\sqrt{s}=13.6$ TeV. Finally, we provide predictions for $pp\\to t\\bar{t} H+X$ with stable top quarks and compare them with the results in which top quarks are reconstructed from their decay products. We show that kinematic cuts, as well as higher-order effects and SMEFT operators in top-quark decays, are important and should be consistently considered together, because they have a significant impact on the shape of the standard observables measured for the $pp\\to t\\bar{t}H+X$ process at the LHC.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.014,
+"1615477"
+],
+[
+0.009,
+"1455793"
+],
+[
+0.009,
+"1671831"
+]
+],
+"topE": [
+[
+0.074,
+"2850123"
+],
+[
+0.045,
+"2830035"
+],
+[
+0.041,
+"1494411"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.04,
+0.21,
+0.0,
+0.0
 ],
 "score": 4.4
 },
@@ -2537,7 +2537,7 @@
 "1746620"
 ],
 [
-0.016,
+0.017,
 "1854224"
 ],
 [
@@ -2685,6 +2685,62 @@
 "score": 3.7
 },
 {
+"arxiv": "2612.15469",
+"section": "new",
+"recid": "3240383",
+"src": "INSPIRE",
+"nref": 55,
+"title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+"authors": [
+"David Cerdeño",
+"Marina Cermeño",
+"Karen Macías Cárdenas"
+],
+"abstract": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up to three orders of magnitude. For heavy mediators, contact annihilation and isoenergetic scattering dominate, and our bounds agree in order of magnitude with previous ones. In this regime, the full numerical solution shifts the bounds by tens of percent to a factor of a few, mainly due to in-scattering. The numerical implementation is publicly available in the code DarkCooling.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.021,
+"1607572"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+]
+],
+"topE": [
+[
+0.048,
+"3083722"
+],
+[
+0.035,
+"2931725"
+],
+[
+0.035,
+"3233342"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.05,
+0.14,
+0.0,
+0.0
+],
+"score": 3.6
+},
+{
 "arxiv": "2612.13822",
 "section": "cross",
 "recid": "3240133",
@@ -2739,7 +2795,7 @@
 0.0,
 0.3
 ],
-"score": 3.7
+"score": 3.6
 },
 {
 "arxiv": "2610.22346",
@@ -2797,62 +2853,6 @@
 0.0,
 0.07,
 0.11,
-0.0,
-0.0
-],
-"score": 3.7
-},
-{
-"arxiv": "2612.15469",
-"section": "new",
-"recid": "3240383",
-"src": "INSPIRE",
-"nref": 55,
-"title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
-"authors": [
-"David Cerdeño",
-"Marina Cermeño",
-"Karen Macías Cárdenas"
-],
-"abstract": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up to three orders of magnitude. For heavy mediators, contact annihilation and isoenergetic scattering dominate, and our bounds agree in order of magnitude with previous ones. In this regime, the full numerical solution shifts the bounds by tens of percent to a factor of a few, mainly due to in-scattering. The numerical implementation is publicly available in the code DarkCooling.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.021,
-"1607572"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-]
-],
-"topE": [
-[
-0.048,
-"3083722"
-],
-[
-0.035,
-"2931725"
-],
-[
-0.034,
-"3233342"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.05,
-0.14,
 0.0,
 0.0
 ],
@@ -2969,6 +2969,61 @@
 "score": 3.4
 },
 {
+"arxiv": "2612.14266",
+"section": "new",
+"recid": "3240158",
+"src": "INSPIRE",
+"nref": 86,
+"title": "Separating mean-field and correlated spectral-function contributions with realistic correlated nucleon kinematics in the NuWro and NEUT event generators",
+"authors": [
+"Rwik Dharmapal Banerjee",
+"Jake McKean"
+],
+"abstract": "We present spectral functions (SFs) of $^{12}$C, $^{16}$O, and $^{40}$Ar in which the mean-field (MF) and correlated (CORR) contributions are calculated and stored separately. We implement these SFs in the NuWro and NEUT Monte Carlo event generators. The MF component is obtained from relativistic mean-field calculations and resolved shell by shell. The CORR component follows the convolution model, allowing the CORR partner nucleon to be sampled conditionally on the struck nucleon's momentum and removal energy, rather than imposing strict back-to-back kinematics. The SFs are benchmarked against inclusive $(e,e')$ scattering data, providing a description comparable to that of previously available SFs. We then compare against exclusive CC$1\\mu2p0π$ measurements from MicroBooNE and a monoenergetic missing-energy measurement from JSNS$^{2}$. In MicroBooNE, realistic partner sampling increases the selected cross section by 7% in NuWro and 2% in NEUT, although these effects are smaller than the differences between the generators. In contrast, the JSNS$^{2}$ comparison reveals consistent effects of the partner treatment in both generators, particularly around the two-nucleon threshold. These results demonstrate that the impact of realistic SRC modeling is observable-dependent and highlight the potential of missing-energy measurements to constrain them. The framework presented here provides a flexible basis for improving nuclear structure and correlated-nucleon kinematics in neutrino event generators, as required by the precision of next-generation experiments.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.007,
+"1854224"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+]
+],
+"topE": [
+[
+0.066,
+"2102705"
+],
+[
+0.02,
+"2830035"
+],
+[
+0.019,
+"3234813"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.02,
+0.19,
+0.0,
+0.0
+],
+"score": 3.4
+},
+{
 "arxiv": "2612.13926",
 "section": "new",
 "recid": "3240136",
@@ -3020,61 +3075,6 @@
 0.06,
 0.02,
 0.04,
-0.0,
-0.0
-],
-"score": 3.3
-},
-{
-"arxiv": "2612.14266",
-"section": "new",
-"recid": "3240158",
-"src": "INSPIRE",
-"nref": 86,
-"title": "Separating mean-field and correlated spectral-function contributions with realistic correlated nucleon kinematics in the NuWro and NEUT event generators",
-"authors": [
-"Rwik Dharmapal Banerjee",
-"Jake McKean"
-],
-"abstract": "We present spectral functions (SFs) of $^{12}$C, $^{16}$O, and $^{40}$Ar in which the mean-field (MF) and correlated (CORR) contributions are calculated and stored separately. We implement these SFs in the NuWro and NEUT Monte Carlo event generators. The MF component is obtained from relativistic mean-field calculations and resolved shell by shell. The CORR component follows the convolution model, allowing the CORR partner nucleon to be sampled conditionally on the struck nucleon's momentum and removal energy, rather than imposing strict back-to-back kinematics. The SFs are benchmarked against inclusive $(e,e')$ scattering data, providing a description comparable to that of previously available SFs. We then compare against exclusive CC$1\\mu2p0π$ measurements from MicroBooNE and a monoenergetic missing-energy measurement from JSNS$^{2}$. In MicroBooNE, realistic partner sampling increases the selected cross section by 7% in NuWro and 2% in NEUT, although these effects are smaller than the differences between the generators. In contrast, the JSNS$^{2}$ comparison reveals consistent effects of the partner treatment in both generators, particularly around the two-nucleon threshold. These results demonstrate that the impact of realistic SRC modeling is observable-dependent and highlight the potential of missing-energy measurements to constrain them. The framework presented here provides a flexible basis for improving nuclear structure and correlated-nucleon kinematics in neutrino event generators, as required by the precision of next-generation experiments.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.007,
-"1854224"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-]
-],
-"topE": [
-[
-0.066,
-"2102705"
-],
-[
-0.02,
-"2830035"
-],
-[
-0.019,
-"3234813"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.02,
-0.19,
 0.0,
 0.0
 ],
@@ -3397,7 +3397,7 @@
 "3233342"
 ],
 [
-0.036,
+0.037,
 "1843058"
 ],
 [
@@ -3772,6 +3772,61 @@
 "score": 1.1
 },
 {
+"arxiv": "2612.15350",
+"section": "new",
+"recid": "3240366",
+"src": "INSPIRE",
+"nref": 23,
+"title": "GPU Acceleration of Hadronic Rescattering in PYTHIA 8.3",
+"authors": [
+"Dipesh Bhandari",
+"Leif Lönnblad"
+],
+"abstract": "Hadronic rescattering in heavy-ion event generation requires searching a large number of hadron pairs for possible collisions. We present an optimized heterogeneous CPU--GPU implementation of hadronic rescattering in PYTHIA 8, in which geometrical candidate searches are performed on the GPU while chronological event evolution and stochastic collision decisions remain on the CPU. The optimizations reduce the overhead associated with memory allocation, candidate construction, synchronization, and communication between the CPU and GPU. In a five-event Pb--Pb benchmark at $\\sqrt{s_{\\mathrm{NN}}}=2.76$~TeV on an NVIDIA A100, the optimized implementation achieves speedup factors of more than 8 relative to the original GPU implementation, more than 12 relative to the reorganized CPU implementation, and more than 40 relative to the default PYTHIA rescattering. For the tested configurations, the optimized GPU implementation reproduces all six recorded validation outputs of the reorganized CPU implementation byte for byte. Comparisons of charged-hadron longitudinal yields and identified-hadron transverse-momentum spectra show close agreement between the CPU and GPU implementations and similar inclusive distributions to default PYTHIA with rescattering enabled. Scattering counts and production-vertex distributions reveal a difference in regeneration-delay sampling, with improved agreement with default PYTHIA when the delay is sampled separately for each candidate pair.",
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.025,
+"3237429"
+],
+[
+0.019,
+"2878308"
+],
+[
+0.017,
+"3188716"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.07,
+0.0,
+0.0
+],
+"score": 1.1
+},
+{
 "arxiv": "2612.15414",
 "section": "cross",
 "recid": "3240392",
@@ -3885,61 +3940,6 @@
 0.0
 ],
 "score": 1.0
-},
-{
-"arxiv": "2612.15350",
-"section": "new",
-"recid": "3240366",
-"src": "INSPIRE",
-"nref": 23,
-"title": "GPU Acceleration of Hadronic Rescattering in PYTHIA 8.3",
-"authors": [
-"Dipesh Bhandari",
-"Leif Lönnblad"
-],
-"abstract": "Hadronic rescattering in heavy-ion event generation requires searching a large number of hadron pairs for possible collisions. We present an optimized heterogeneous CPU--GPU implementation of hadronic rescattering in PYTHIA 8, in which geometrical candidate searches are performed on the GPU while chronological event evolution and stochastic collision decisions remain on the CPU. The optimizations reduce the overhead associated with memory allocation, candidate construction, synchronization, and communication between the CPU and GPU. In a five-event Pb--Pb benchmark at $\\sqrt{s_{\\mathrm{NN}}}=2.76$~TeV on an NVIDIA A100, the optimized implementation achieves speedup factors of more than 8 relative to the original GPU implementation, more than 12 relative to the reorganized CPU implementation, and more than 40 relative to the default PYTHIA rescattering. For the tested configurations, the optimized GPU implementation reproduces all six recorded validation outputs of the reorganized CPU implementation byte for byte. Comparisons of charged-hadron longitudinal yields and identified-hadron transverse-momentum spectra show close agreement between the CPU and GPU implementations and similar inclusive distributions to default PYTHIA with rescattering enabled. Scattering counts and production-vertex distributions reveal a difference in regeneration-delay sampling, with improved agreement with default PYTHIA when the delay is sampled separately for each candidate pair.",
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.02,
-"2878308"
-],
-[
-0.016,
-"2665284"
-],
-[
-0.016,
-"3206672"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.06,
-0.0,
-0.0
-],
-"score": 0.9
 },
 {
 "arxiv": "2612.13826",
@@ -4503,8 +4503,8 @@
 {
 "arxiv": "2612.14556",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
+"recid": "3240492",
+"src": "INSPIRE",
 "nref": 41,
 "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
 "authors": [

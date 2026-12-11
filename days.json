@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-11",
+  "page": "hep-ph-2026-12-11.html",
+  "built": "2026-12-11",
+  "code": "fe3c41287942",
+  "nlist": 94,
+  "nrel": 20,
+  "top": [
+   {
+    "arxiv": "2612.15585",
+    "title": "Scalar Fields in Baryogenesis: A Role-Based Survey",
+    "score": 37.9,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.16884",
+    "title": "A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee",
+    "score": 33.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.15834",
+    "title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes",
+    "score": 30.9,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "page": "hep-ph-2026-12-10.html",
-  "built": "2026-12-10",
+  "built": "2026-12-11",
   "code": "fe3c41287942",
   "nlist": 89,
   "nrel": 21,
@@ -22,7 +50,7 @@
    {
     "arxiv": "2610.12443",
     "title": "A scalar-extended ${\\rm U(1)_{L_μ-L_τ}}$ explanation of the LUX-ZEPLIN 248 keV excess",
-    "score": 32.3,
+    "score": 32.4,
     "section": "replacement"
    }
   ]
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-09",
   "page": "hep-ph-2026-12-09.html",
-  "built": "2026-12-10",
+  "built": "2026-12-11",
   "code": "fe3c41287942",
   "nlist": 77,
   "nrel": 17,
@@ -38,19 +66,19 @@
    {
     "arxiv": "2608.06957",
     "title": "Probing dark matter through charged Higgs pair production at future multi-TeV muon colliders: A machine-learning analysis",
-    "score": 66.0,
+    "score": 65.9,
     "section": "replacement"
    },
    {
     "arxiv": "2612.13585",
     "title": "A Covariance Matrix Approach to the CONUS+ Run 2 CE$ν$NS Data: Standard Model Tests and New Physics Constraints",
-    "score": 44.1,
+    "score": 44.0,
     "section": "new"
    },
    {
     "arxiv": "2612.12540",
     "title": "Neutral fermion dark matter in the extension of LRSM with three fermion triplets",
-    "score": 39.1,
+    "score": 39.2,
     "section": "new"
    }
   ]
