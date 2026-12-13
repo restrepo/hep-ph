@@ -6,12 +6,18 @@
 Corpus: the network papers plus every paper cited by at least 2 of them (about 25,000 works). Their INSPIRE
 reference lists are downloaded (about 500 requests of 50 records, at most 2 per second) and citation-topics
 (pip install citation-topics python-igraph leidenalg) clusters the corpus by its citation links (Leiden).
-Output: one JSON with each corpus paper's topic and, per topic, its size and most cited title. The map changes
-slowly, so it is rebuilt once a year; the author's profile over it is recomputed from the current network at
-every scoring run, so new own papers count at once.
+Output: one JSON with each corpus paper's topic and, per topic, its size and the title of the paper most cited
+inside it (its label); and next to it <out>_vosviewer.json, the graph of topics for VOSviewer Online
+(https://app.vosviewer.com/?json=<public URL of the file>): one circle per topic (size: papers; colour: area of
+related topics; score: the author's share), one line per pair of topics, as strong as the citation links between
+them. The map changes slowly, so it is rebuilt once a year; the author's profile over it is recomputed from the
+current network at every scoring run, so new own papers count at once.
 """
-import argparse, gzip, json, os, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
+import argparse, gzip, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hepph_match import network, topic_profile  # noqa: E402
 
 UA = {"User-Agent": "hep-ph-topics/1.0 (academic literature alert)"}
 API = "https://inspirehep.net/api/literature?"
@@ -29,6 +35,23 @@ def get(params, pause, tries=8):
         except Exception:
             time.sleep(5 * (i + 1))
     sys.exit(f"INSPIRE did not answer: {url[:100]}")
+
+GENERIC = re.compile(r"review of particle physics|planck 20\d\d results", re.I)
+
+def plain(t):
+    """Title without LaTeX: $Z^\\prime$ -> Z′, $k_t$ -> kt."""
+    t = re.sub(r"\\prime", "′", t)
+    t = re.sub(r"\\(mathrm|text|rm|bf|it|mathcal|bm|boldsymbol|mathbf)\b", "", t)
+    t = re.sub(r"\\([a-zA-Z]+)", lambda m: {"to": "→", "nu": "ν", "mu": "μ", "tau": "τ", "gamma": "γ", "alpha": "α",
+                                               "beta": "β", "chi": "χ", "ell": "ℓ", "pi": "π", "eta": "η",
+                                               "Lambda": "Λ", "sqrt": "√", "times": "×"}.get(m.group(1), ""), t)
+    t = re.sub(r"[$^_{}~]", "", t)
+    return " ".join(t.split())
+
+def vos_path(out):
+    """topics_991924.json -> topics_991924_vosviewer.json (also for a temporary name ending in .json.tmp)."""
+    base, tmp = (out[:-4], ".tmp") if out.endswith(".tmp") else (out, "")
+    return os.path.splitext(base)[0] + "_vosviewer.json" + tmp
 
 def main():
     ap = argparse.ArgumentParser()
@@ -66,20 +89,43 @@ def main():
         cmd = [exe if os.path.exists(exe) else "citation-topics", "run", inp, os.path.join(tmp, "out"),
                "--resolution", f"{a.resolution:g}", "--min-size", str(a.min_size), "-q"]
         subprocess.run(cmd, check=True, env={**os.environ, "PYTHONHASHSEED": "0"})
+        subprocess.run(cmd[:1] + ["export", os.path.join(tmp, "out"), "--vosviewer", "-q"], check=True)
         topic = {}
         with gzip.open(os.path.join(tmp, "out", "works.jsonl.gz"), "rt") as f:
             for line in f:
                 w = json.loads(line)
                 if w.get("topic") is not None and w["topic"] >= 0: topic[w["id"]] = w["topic"]
+        T = {e["topic"]: e for e in json.load(open(os.path.join(tmp, "out", "topics.json")))}
+        vos = json.load(open(os.path.join(tmp, "out", "topics_vosviewer.json")))
     size = Counter(topic.values())
+    # label: the paper most cited inside the topic (most cited overall when the run lists none), skipping the
+    # Review of Particle Physics and Planck, which are cited everywhere
+    top = {t: [x["id"] for x in T.get(t, {}).get("most_cited", [])
+               if x["id"] in works and not GENERIC.search(works[x["id"]]["title"])] for t in size}
     label = {}
     for k in sorted(topic, key=lambda k: -works[k]["cites"]):
-        label.setdefault(topic[k], works[k]["title"])
+        label.setdefault(topic[k], plain(works[k]["title"]))
+    for t, ids in top.items():
+        if ids: label[t] = plain(works[ids[0]]["title"])
+    # the author's share of each topic, as the daily scorer computes it
+    net = network(a.network, None, str(N["author"]["recid"]))[0]
+    share = topic_profile(net, topic, int(time.strftime("%Y")))
+    esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    for it in vos["network"]["items"]:
+        t = it["id"] - 1; lab = label.get(t, f"Topic {t}")
+        it["label"] = lab if len(lab) <= 60 else lab[:58] + "…"
+        e = T.get(t, {})
+        years = f", {e['year_p10']}–{e['year_p90']}" if "year_p10" in e else ""
+        it["description"] = (f"<b>{esc(lab)}</b><br>{size[t]:,} papers{years}; your share {100 * share.get(t, 0):.1f}%"
+                             "<br>Most cited inside the topic:<br>" +
+                             "<br>".join(f"• {esc(plain(works[k]['title']))}" for k in top.get(t, [])[:5]))
+        it["scores"] = {**it.get("scores", {}), "Your share (%)": round(100 * share.get(t, 0), 2)}
     out = {"format": "hep-topics/1", "author": N["author"], "built": time.strftime("%Y-%m-%d"),
            "network_built": N["built"], "params": {"resolution": a.resolution, "min_size": a.min_size, "min_cited": a.min_cited},
            "corpus": len(works), "topics": {str(t): {"size": n, "label": label[t]} for t, n in sorted(size.items())},
            "topic": {k: topic[k] for k in sorted(topic, key=int)}}
     with open(a.out, "w") as f: json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    with open(vos_path(a.out), "w") as f: json.dump(vos, f, ensure_ascii=False, separators=(",", ":"))
     log(f"wrote {a.out}: {len(topic)} of {len(works)} corpus papers in {len(size)} topics, "
         f"{os.path.getsize(a.out) / 1024:.0f} KB")
 

@@ -13,7 +13,7 @@ template.html or this file), or was built less than --settle days after the list
 (INSPIRE may not have harvested every paper yet). Pages of older days are kept
 and listed in the archive. Writes <site>/index.html, <site>/days.json and <site>/.nojekyll.
 """
-import argparse, hashlib, html, json, os, re, subprocess, sys, time, urllib.request
+import argparse, hashlib, html, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -133,6 +133,7 @@ h3{{font-family:Spectral,Georgia,serif;font-weight:600;font-size:1.1rem;margin:0
 {f'<section><h3>Earlier days</h3><ul class="arch">{arch}</ul></section>' if arch else ''}
 <footer class="foot">
   <p><b>Network.</b> {c["own"]} of your papers with at most {net["params"]["max_authors"]} authors and {c["external"]} papers by others around them ({c["coupled"]} by bibliographic coupling, {c["citing"]} papers citing yours), built from INSPIRE-HEP on {e(net["built"])}. File: <a href="{e(netlink)}">{e(os.path.basename(args.network))}</a>.</p>
+{topics_par(args, site)}
   <p><b>Method.</b> Pages made with the hep-network-builder and hep-ph-network-match tools in <a href="https://github.com/{e(args.repo)}/tree/main/tools">tools/</a>; rebuilt every weekday evening by a GitHub Actions workflow. Updated {time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}.</p>
 </footer>
 </div>
@@ -140,6 +141,18 @@ h3{{font-family:Spectral,Georgia,serif;font-weight:600;font-size:1.1rem;margin:0
 </html>
 """
     open(os.path.join(site, "index.html"), "w").write(body)
+
+def topics_par(args, site):
+    """Footer paragraph on the topic map, with its graph of topics opened in VOSviewer Online (the file must be public:
+    it is linked through the GitHub Pages address of the repository)."""
+    vos = os.path.splitext(args.topics)[0] + "_vosviewer.json" if args.topics else ""
+    if not (vos and os.path.exists(args.topics) and os.path.exists(vos)): return ""
+    T = json.load(open(args.topics)); owner, name = args.repo.split("/", 1)
+    url = f"https://{owner.lower()}.github.io/{name}/{os.path.basename(vos)}"
+    e = html.escape
+    return (f'  <p><b>Topics.</b> The network and the papers it cites, grouped into {len(T["topics"])} citation topics with '
+            f'<a href="https://github.com/restrepo/citation-topics">citation-topics</a> on {e(T["built"])} (used by the topic gate): '
+            f'<a href="https://app.vosviewer.com/?json={urllib.parse.quote(url, safe="")}">open the graph of topics in VOSviewer Online</a>.</p>')
 
 def main():
     ap = argparse.ArgumentParser()
