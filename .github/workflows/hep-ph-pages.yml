@@ -130,6 +130,7 @@ jobs:
           import json, os, datetime
           E = os.environ; p = E["TOPICS"]
           if not os.path.exists(p): print("missing")
+          elif not os.path.exists(p[:-5] + "_vosviewer.json"): print("no VOSviewer file")
           else:
               t = json.load(open(p))
               age = (datetime.date.today() - datetime.date.fromisoformat(t["built"])).days
@@ -140,7 +141,7 @@ jobs:
             echo "rebuilding the topic map ($stale)"
             python3 -m pip install --quiet citation-topics python-igraph leidenalg
             python3 tools/build_topics.py --network "$NETWORK" --out "$TOPICS.tmp"
-            mv "$TOPICS.tmp" "$TOPICS"
+            mv "$TOPICS.tmp" "$TOPICS"; mv "${TOPICS%.json}_vosviewer.json.tmp" "${TOPICS%.json}_vosviewer.json"
           else
             echo "topic map is recent; keeping it"
           fi

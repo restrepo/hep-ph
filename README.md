@@ -21,7 +21,8 @@ variable `INSPIRE_AUTHOR`.
   after which rebuilds reuse it as is and only redo the scoring; kept for the days shown) and `network_<author>.json`, the compact network (own papers with ≤ 10 authors,
   the papers most coupled to them, the important papers citing them and every paper citing them from the last 10 years
   and the current one), with the technical phrases they share most (used for the 10% "shared topics" part of
-  the score), and `topics_<author>.json`, the topic map (see below). `main` holds only code and data, so forks can sync without conflicts.
+  the score), and `topics_<author>.json`, the topic map, with `topics_<author>_vosviewer.json`, its graph of topics
+for VOSviewer (see below). `main` holds only code and data, so forks can sync without conflicts.
 
 ## Topic gate
 
@@ -36,6 +37,12 @@ are never gated.
   [citation-topics](https://github.com/restrepo/citation-topics) (Leiden clustering of their citation links,
   resolution 4). Building it downloads their reference lists from INSPIRE (about 20 minutes) and installs
   `citation-topics python-igraph leidenalg`; the daily runs need neither.
+- **See the topics** of the author 991924
+  [in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Frestrepo.github.io%2Fhep-ph%2Ftopics_991924_vosviewer.json):
+  one circle per topic, sized by its papers and coloured by area (groups of related topics). Lines join topics
+  as strongly as their papers cite each other. Each topic is named after the paper most cited inside it, and
+  hovering over it shows the author's share and its most cited papers (*Color → Your share (%)* colours the map
+  by it). The site's index page links to the graph of whichever author the site is for.
 - **Your topic shares** are recomputed at every run from the current network: for each of your papers, the
   fraction of its links (its references and the network papers citing it) in each topic, recent papers weighing
   more (half-life 5 years). New papers of yours count at once, without rebuilding the map.
