@@ -97,14 +97,15 @@ Selection (as in restrepo/hep-ph data/inspire/README.md):
                 >= --cite-own-min own papers, or from the last --recent-years years (and the
                 current one), so new papers citing recent work about the author's are linked
 Output: one JSON with, per paper, id, kind (R own / E external), title, arXiv, year, citations,
-first author, author count and the INSPIRE ids it references; plus the co-author names.
+first author, author count and the INSPIRE ids it references ("p": 1 marks a Review of Particle Physics);
+plus the co-author names.
 """
 import argparse, json, math, re, sys, time, urllib.parse, urllib.request
 from collections import Counter, defaultdict
 
 UA = {"User-Agent": "hep-network-builder/1.0 (academic literature alert)"}
 API = "https://inspirehep.net/api/literature?"
-META = "control_number,titles.title,arxiv_eprints.value,earliest_date,citation_count,author_count,collaborations,references.record"
+META = "control_number,titles.title,arxiv_eprints.value,earliest_date,citation_count,author_count,collaborations,references.record,rpp"
 
 def get(params, tries=5):
     url = API + urllib.parse.urlencode(params)
@@ -135,7 +136,8 @@ def compact(m, kind):
             "a": (m.get("arxiv_eprints") or [{}])[0].get("value", ""),
             "y": int((m.get("earliest_date") or "0")[:4] or 0), "c": m.get("citation_count") or 0,
             "f": (m.get("authors") or [{"full_name": "?"}])[0]["full_name"].split(",")[0],
-            "n": m.get("author_count") or len(m.get("authors", [])), "r": sorted(set(refs(m)))}
+            "n": m.get("author_count") or len(m.get("authors", [])), "r": sorted(set(refs(m))),
+            **({"p": 1} if m.get("rpp") else {})}
 
 def by_recids(ids, fields):
     out = {}
@@ -309,7 +311,7 @@ def main():
     for m in list(own) + list(E.values()):
         if m.get("authors"): m["authors"] = m["authors"][:1]
     net = {"format": "hep-network/1", "author": {"recid": A, "name": name}, "built": time.strftime("%Y-%m-%d"),
-           "query": f"authors.recid:{A} and ac 1->{a.max_authors}",
+           "query": f"authors.recid:{A} and ac 1->{a.max_authors}", "flags": ["rpp"],
            "params": {k: v for k, v in vars(a).items() if k not in ("out", "author_recid")},
            "counts": {"own": len(own), "external": len(E), "coupled": len(keep), "citing": len(imp)},
            "coauthors": co,

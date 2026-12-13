@@ -148,6 +148,8 @@ def main():
     ap.add_argument("--category", default="hep-ph"); ap.add_argument("--tz", default="America/Bogota")
     ap.add_argument("--extra-topics", default="", help="your watch topics, 'phrase[=weight]; ...'")
     ap.add_argument("--topic-half-life", type=float, default=5, help="years for a paper's weight in the shared topics to halve")
+    ap.add_argument("--topics", default="", help="topic map from build_topics.py (turns on the topic gate)")
+    ap.add_argument("--topic-gate", type=float, default=0.05, help="scores times min(1, topic fit / this); 0: no gate")
     ap.add_argument("--next-min-score", type=float, default=6,
                     help="the folded list also has every paper scoring at least this (below the threshold)")
     ap.add_argument("--next", type=int, default=20, help="papers below the threshold in each page's folded list")
@@ -178,7 +180,9 @@ def main():
     # pages made by older code (template or scorer) or other settings are rebuilt, so changes reach every day
     code = hashlib.sha256(b"".join(open(os.path.join(HERE, f), "rb").read()
                                    for f in ("hepph_match.py", "template.html", "build_site.py")) +
-                          f"{args.category}|{args.threshold:g}|{args.next}|{args.topic_half_life:g}|{args.extra_topics}|{args.next_min_score:g}".encode()).hexdigest()[:12]
+                          f"{args.category}|{args.threshold:g}|{args.next}|{args.topic_half_life:g}|{args.extra_topics}|{args.next_min_score:g}".encode() +
+                          (f"|{args.topic_gate:g}|{json.load(open(args.topics))['built']}".encode()
+                           if args.topics and os.path.exists(args.topics) and args.topic_gate > 0 else b"")).hexdigest()[:12]
 
     # arXiv answers 429 to bursts from cloud runners: pause between days, wait longer on each retry,
     # and leave a day that still fails for the next run (an older day never takes its place).
@@ -196,7 +200,7 @@ def main():
             p = subprocess.run([sys.executable, "-I", os.path.join(HERE, "hepph_match.py"), "--network", args.network,
                                 "--date", ds, "--threshold", str(args.threshold), "--category", args.category,
                                 "--next", str(args.next), "--next-min-score", str(args.next_min_score), "--topic-half-life", str(args.topic_half_life),
-                                "--extra-topics", args.extra_topics,
+                                "--extra-topics", args.extra_topics, "--topics", args.topics, "--topic-gate", str(args.topic_gate),
                                 "--work", os.path.join(args.work, ds), "--recent-html", recent, "--out", out,
                                 "--listing-cache", os.path.join(args.site, "listings", f"{ds}.json")] +
                                (["--final"] if (today - d).days >= args.settle else []),
