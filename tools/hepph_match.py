@@ -2,7 +2,7 @@
 """Rank an arXiv listing by how strongly each paper belongs to a citation network.
 
   python3 -I hepph_match.py (--network NETWORK.json | [--own OWN.json] --external EXT.json.gz)
-         [--date YYYY-MM-DD|yesterday|latest]
+         [--topics TOPICS.json [--topic-gate 0.05]] [--date YYYY-MM-DD|yesterday|latest]
          [--tz America/Bogota] [--category hep-ph] [--threshold 10] [--sections new,cross,replacement]
          [--author-recid 991924] [--author-name "Last, First"]
          [--work DIR] [--recent-html FILE] --out PAGE.html
@@ -10,6 +10,7 @@
 --network   compact network file from build_network.py (own + external papers, co-authors)
 --own       INSPIRE search response with the author's own papers (hits.hits[n].metadata)
 --external  INSPIRE search response (optionally .gz) with the other network papers
+--topics    topic map from build_topics.py: multiplies each score by min(1, topic fit / --topic-gate)
 --date      announcement date; default 'yesterday' = the latest announcement day in
             arxiv.org/list/<cat>/recent dated before today in --tz; 'latest' = arxiv.org/list/<cat>/new
 If the catchup page for --date is refused, the day's new submissions and cross-lists are read from
@@ -238,7 +239,8 @@ def network(own, ext, me_recid):
     d0 = load_json(own) if own else None
     if d0 and d0.get("format") == "hep-network/1":
         net = {str(p["id"]): {"kind": p["k"], "refs": {str(x) for x in p["r"]}, "title": p["t"], "arxiv": p["a"],
-                              "year": p["y"], "cites": p["c"], "first": p["f"], "nauth": p["n"]} for p in d0["papers"]}
+                              "year": p["y"], "cites": p["c"], "first": p["f"], "nauth": p["n"], "rpp": bool(p.get("p"))}
+               for p in d0["papers"]}
         return net, d0.get("coauthors", []), d0["author"]["name"], str(d0["author"]["recid"])
     net, co, me = {}, set(), None
     for kind, d in (("R", d0), ("E", load_json(ext))):
@@ -249,7 +251,7 @@ def network(own, ext, me_recid):
                       "title": m["titles"][0]["title"], "arxiv": (m.get("arxiv_eprints") or [{}])[0].get("value", ""),
                       "year": int((m.get("earliest_date") or "0")[:4] or 0), "cites": m.get("citation_count") or 0,
                       "first": (m.get("authors") or [{"full_name": "?"}])[0]["full_name"].split(",")[0],
-                      "nauth": m.get("author_count", len(m.get("authors", [])))}
+                      "nauth": m.get("author_count", len(m.get("authors", []))), "rpp": bool(m.get("rpp"))}
             if kind == "R":
                 for a in m.get("authors", []):
                     if a.get("record", {}).get("$ref", "").rsplit("/", 1)[-1] == me_recid: me = me or a["full_name"]
@@ -332,10 +334,38 @@ def recent_weights(phrases, half_life, now):
         out.append([p, round(w, 3), no, ne, bg, yo, ye])
     return {**phrases, "list": out, "half_life": half_life}
 
+# ---------- topic map (citation-topics, tools/build_topics.py) ----------
+def topic_profile(net, T, now, half_life=5):
+    """The author's share of each topic: sum over own papers of 2**(-age/half_life) times the fraction of the paper's
+    links (its references and the network papers citing it) that lie in the topic; normalised."""
+    cited_by = {}
+    for k, v in net.items():
+        for x in v["refs"]: cited_by.setdefault(x, []).append(k)
+    a = Counter()
+    for k, v in net.items():
+        if v["kind"] != "R": continue
+        links = [T[x] for x in list(v["refs"]) + cited_by.get(k, []) if x in T]
+        if not links: continue
+        w = 0.5 ** (max(0, now - v["year"]) / half_life)
+        for t, n in Counter(links).items(): a[t] += w * n / len(links)
+    s = sum(a.values()) or 1
+    return {t: x / s for t, x in a.items()}
+
+def topic_fit(prof, refs, T):
+    """Cosine between the author's topic shares and the paper's references per topic, times 1 - exp(-n/5) for its n
+    references with a topic (0 to 1): how much the paper's bibliography lies in the author's topics."""
+    q = Counter(T[x] for x in refs if x in T); n = sum(q.values())
+    if not n or not prof: return 0.0
+    dot = sum(prof.get(t, 0) * c for t, c in q.items())
+    return dot / (math.sqrt(sum(x * x for x in prof.values())) * math.sqrt(sum(c * c for c in q.values()))) * (1 - math.exp(-n / 5))
+
 # ---------- 4. score ----------
-def score_all(rows, net, co, me_name, phrases=None, watch=None):
+def score_all(rows, net, co, me_name, phrases=None, watch=None, topics=None, gate=0.05):
     """Score 0-100. With the network's phrases: 35% direct citations, 30% coupling to own papers, 15% coupling to the
-    network, 10% authorship, 10% shared topics; without them (older network file): 40/35/15/10."""
+    network, 10% authorship, 10% shared topics; without them (older network file): 40/35/15/10. A Review of Particle
+    Physics, like a paper with > 1000 citations, counts 0.1 in the direct part. With a topic map (topics = {recid:
+    topic}), the score is multiplied by min(1, fit/gate), fit being topic_fit(): a paper whose references lie outside
+    the author's topics is pushed down, unless the author or a co-author wrote it or it has no linked references."""
     P = {p: w for p, w, *_ in (phrases or {}).get("list", [])}
     for p, w in (watch or {}).items(): P[p] = max(P.get(p, 0.0), w)     # your watch topics
     D = len(net); df = Counter()
@@ -344,6 +374,8 @@ def score_all(rows, net, co, me_name, phrases=None, watch=None):
     NV = {k: {x: idf(x) for x in v["refs"]} for k, v in net.items()}
     NN = {k: math.sqrt(sum(w * w for w in v.values())) or 1 for k, v in NV.items()}
     cok = {namekey(n): n for n in co}; mek = namekey(me_name)
+    prof = topic_profile(net, topics, int(time.strftime("%Y"))) if topics and gate > 0 else None
+    low = lambda k: net[k]["cites"] > 1000 or net[k].get("rpp")
     for r in rows:
         refs = r["refs"]; v = {x: idf(x) for x in refs}; vn = math.sqrt(sum(w * w for w in v.values())) or 1
         cs = {k: sum(w * NV[k][x] for x, w in v.items() if x in NV[k]) / (vn * NN[k]) for k in net}
@@ -353,7 +385,7 @@ def score_all(rows, net, co, me_name, phrases=None, watch=None):
         topE = sorted(((c, k) for k, c in cs.items() if net[k]["kind"] == "E"), reverse=True)[:5]
         ak = [namekey(x) for x in r["authors"]]
         isme = mek in ak; coa = [cok[k] for k in ak if k in cok]
-        wE = sum(1.0 if net[k]["cites"] <= 1000 else 0.1 for k in citE)
+        wE = sum(0.1 if low(k) else 1.0 for k in citE)
         s_dir = 1 - math.exp(-(1.0 * len(citR) + 0.6 * wE))
         cR = topR[0][0] if topR else 0; mR = sum(c for c, _ in topR[:3]) / 3
         s_cpl = min(1, (0.6 * cR + 0.4 * mR) / 0.30)
@@ -363,10 +395,12 @@ def score_all(rows, net, co, me_name, phrases=None, watch=None):
         s_top = 1 - math.exp(-sum(P[p] for p in tm) / 3.0)
         parts = (s_dir, s_cpl, s_cplE, s_auth) + ((s_top,) if P else ())
         wts = (0.35, 0.30, 0.15, 0.10, 0.10) if P else (0.40, 0.35, 0.15, 0.10)
-        r.update(citR=citR, citE=citE, topR=topR, topE=topE, isme=isme, coauthors=coa,
+        fit = topic_fit(prof, refs, topics) if prof else None
+        g = 1.0 if fit is None or isme or coa or not refs else min(1.0, fit / gate)
+        r.update(fit=None if fit is None else round(fit, 3), gate=round(g, 2), citR=citR, citE=citE, topR=topR, topE=topE, isme=isme, coauthors=coa,
                  topics=[p for p in tm if P[p] >= 0.3 and p not in (watch or {})],
                  watch=[p for p in tm if p in (watch or {})], parts=[round(x, 2) for x in parts],
-                 score=round(100 * sum(w * x for w, x in zip(wts, parts)), 1))
+                 score=round(100 * g * sum(w * x for w, x in zip(wts, parts)), 1))
     rows.sort(key=lambda r: -r["score"])
 
 # ---------- 5. page ----------
@@ -378,7 +412,8 @@ def why(r, net):
     if r["isme"]: bits.append("You are an author.")
     if r["coauthors"]: bits.append("Co-authors of yours: " + ", ".join(c.split(",")[0] for c in r["coauthors"]) + ".")
     if r["citR"]: bits.append("Cites your papers: " + ", ".join(lab(x) for x in r["citR"]) + ".")
-    spec = [x for x in r["citE"] if net[x]["cites"] <= 1000]; gen = [x for x in r["citE"] if net[x]["cites"] > 1000]
+    low = lambda x: net[x]["cites"] > 1000 or net[x].get("rpp")
+    spec = [x for x in r["citE"] if not low(x)]; gen = [x for x in r["citE"] if low(x)]
     if spec: bits.append(f"Cites {len(spec)} network paper{'s' if len(spec) > 1 else ''}: " +
                          ", ".join(lab(x) for x in spec[:6]) + ("…" if len(spec) > 6 else "") + ".")
     if gen: bits.append("Also cites widely used network papers: " + ", ".join(lab(x) for x in gen) + ".")
@@ -387,6 +422,8 @@ def why(r, net):
                               f"(coupling {c:.2f}, {len(refs & net[b]['refs'])} shared references).")
     if r.get("topics"): bits.append("Shared topics: " + ", ".join(r["topics"][:5]) + ".")
     if r.get("watch"): bits.append("Your watch topics: " + ", ".join(r["watch"]) + ".")
+    if r.get("gate", 1) < 1: bits.append(f"Few of its references lie in your citation topics (topic fit {r['fit']:.2f}): "
+                                         f"score × {r['gate']:.2f}.")
     return " ".join(bits)
 
 def build(rows, net, th, meta, out, nnext=20, nmin=6.0):
@@ -456,6 +493,9 @@ def main():
     ap.add_argument("--next", type=int, default=20, help="at least this many papers below the threshold in the folded list")
     ap.add_argument("--next-min-score", type=float, default=6,
                     help="the folded list also has every paper scoring at least this (below the threshold)")
+    ap.add_argument("--topics", help="topic map made by build_topics.py: turns on the topic gate")
+    ap.add_argument("--topic-gate", type=float, default=0.05,
+                    help="with --topics, scores are multiplied by min(1, topic fit / this) (0: no gate)")
     ap.add_argument("--sections", default="new,cross,replacement")
     ap.add_argument("--author-recid", default="991924"); ap.add_argument("--author-name", help="default: read from the network file or the author's INSPIRE records")
     ap.add_argument("--work", default="hepph_work"); ap.add_argument("--out", required=True)
@@ -531,12 +571,16 @@ def main():
                              a.topic_half_life, int(time.strftime("%Y")))
     if nname and not a.author_name_given: a.author_name, a.author_recid = nname, nrecid
     watch = watch_topics(a.extra_topics)
-    score_all(rows, net, co, a.author_name or "", phrases, watch)
+    TM = load_json(a.topics) if a.topics and os.path.exists(a.topics) and a.topic_gate > 0 else None
+    if TM and str(TM["author"]["recid"]) != str(nrecid):
+        print(f"[warn] {a.topics} is for author {TM['author']['recid']}, not {nrecid}: no topic gate", file=sys.stderr); TM = None
+    score_all(rows, net, co, a.author_name or "", phrases, watch, TM and TM["topic"], a.topic_gate)
     yr = int("20" + rows[0]["arxiv"][:2]) if rows else int(time.strftime("%Y"))
     meta = {"date": label, "url": url, "cat": a.category, "year": yr, "built": time.strftime("%Y-%m-%d"), "topics": bool(phrases),
             "halfLife": (phrases or {}).get("half_life"), "watch": sorted(watch), "nextMin": a.next_min_score, "nextCount": a.next,
             "nown": sum(1 for v in net.values() if v["kind"] == "R"), "next": sum(1 for v in net.values() if v["kind"] == "E"),
-            "onInspire": on_inspire}
+            "onInspire": on_inspire, "gate": a.topic_gate if TM else 0,
+            "topicsBuilt": TM and TM["built"], "ntopics": TM and len(TM["topics"])}
     nr, nn, ne = build(rows, net, a.threshold, meta, a.out, a.next, a.next_min_score)
     json.dump([{**{k: v for k, v in r.items() if k not in ("refs",)},
                 "topR": [(round(c, 3), k) for c, k in r["topR"][:3]], "topE": [(round(c, 3), k) for c, k in r["topE"][:3]]}

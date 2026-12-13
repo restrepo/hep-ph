@@ -5,7 +5,8 @@ author: by default [991924](https://inspirehep.net/authors/991924), or the one s
 variable `INSPIRE_AUTHOR`.
 
 - `tools/build_network.py` (hep-network-builder), `tools/hepph_match.py` + `tools/template.html`
-  (hep-ph-network-match), `tools/build_site.py` (index and last-5-days logic).
+  (hep-ph-network-match), `tools/build_site.py` (index and last-5-days logic), `tools/build_topics.py` (the
+  yearly topic map for the topic gate, made with [citation-topics](https://github.com/restrepo/citation-topics)).
 - `skills/hep-network-builder/SKILL.md`, `skills/hep-ph-network-match/SKILL.md`, `skills/hep-ph-topic-boost/SKILL.md`
   (`tools/boost_topics.py`: watch topics that lift a given paper) — the skills with the current code
   (upload them in claude.ai → Settings → Capabilities → Skills to update the skills).
@@ -20,7 +21,34 @@ variable `INSPIRE_AUTHOR`.
   after which rebuilds reuse it as is and only redo the scoring; kept for the days shown) and `network_<author>.json`, the compact network (own papers with ≤ 10 authors,
   the papers most coupled to them, the important papers citing them and every paper citing them from the last 10 years
   and the current one), with the technical phrases they share most (used for the 10% "shared topics" part of
-  the score). `main` holds only code and data, so forks can sync without conflicts.
+  the score), and `topics_<author>.json`, the topic map (see below). `main` holds only code and data, so forks can sync without conflicts.
+
+## Topic gate
+
+The score of each paper is multiplied by min(1, fit / `TOPIC_GATE`), where the *topic fit* says how much of the
+paper's bibliography lies in your research topics. Papers that reach the threshold through one generic citation
+(typically the Review of Particle Physics) but whose references are about other subjects (hadron spectroscopy,
+PDFs, heavy-ion physics…) then drop out; papers by you or your co-authors, and papers with no linked references,
+are never gated.
+
+- **Topic map** (`topics_<author>.json`, rebuilt once a year, `TOPICS_MAX_AGE`): the network papers and every
+  paper cited by at least two of them (about 25,000 works) are grouped into about 50 topics by
+  [citation-topics](https://github.com/restrepo/citation-topics) (Leiden clustering of their citation links,
+  resolution 4). Building it downloads their reference lists from INSPIRE (about 20 minutes) and installs
+  `citation-topics python-igraph leidenalg`; the daily runs need neither.
+- **Your topic shares** are recomputed at every run from the current network: for each of your papers, the
+  fraction of its links (its references and the network papers citing it) in each topic, recent papers weighing
+  more (half-life 5 years). New papers of yours count at once, without rebuilding the map.
+- **Topic fit** of a listing paper: cosine between your topic shares and its references per topic, times
+  1 − e<sup>−n/5</sup> for its n references with a topic (0 to 1). With the default `TOPIC_GATE` 0.05, a paper
+  needs a fit of 0.05 to keep its full score.
+
+In a test on 5 listing days (2026-12-07 to 12-11) for INSPIRE authors 991924 and 1045947, the gate removed 25 of
+108 and 35 of 134 papers scoring at least 10, all off topic, and did not change how high each author's own later
+papers rank against the listing. A map one year old still removed about 80% of them and removed nothing on topic.
+
+The Review of Particle Physics (INSPIRE `rpp` flag) also counts like a paper with over 1,000 citations (0.1) in
+the direct-citation part: citing it alone used to give 15.8 points.
 
 ## GitHub Pages
 
@@ -45,7 +73,7 @@ is a repository variable.
 6. **Enable the scheduled runs and do the first run.** **Actions → hep-ph network pages.** GitHub
    shows that scheduled workflows are disabled in forks: click **Enable workflow** (without this the
    site is never updated automatically). Then **Run workflow** (branch `main`). It builds the
-   author's citation network from INSPIRE (10–25 minutes), then the pages for the last 5 arXiv hep-ph
+   author's citation network from INSPIRE (10–25 minutes) and its topic map (about 20 minutes), then the pages for the last 5 arXiv hep-ph
    announcement days, creates the `site` branch with the generated files and publishes them.
 7. **Open the site** at `https://<github-user>.github.io/hep-ph/` (the run's *deploy* step shows the
    address). From then on it updates by itself every weekday evening (21:17 Bogotá, with a backup run at 08:17 the next morning) and rebuilds the
@@ -74,6 +102,8 @@ is a repository variable.
 | `DAYS` | `5` | Announcement days shown on the site. |
 | `TIMEZONE` | `America/Bogota` | Time zone that decides which day is "today". |
 | `EXTRA_TOPICS` | (none) | Your **watch topics**: phrases you want to count in the shared-topics part even if your own papers don't use them, as `phrase=weight; phrase=weight` (weight 1 by default, at most 4; 2–5 words, no filler words such as "into"). Example: `neutrino portal=1; MeV dark matter=1.5`. Matching papers list them as "Your watch topics: …". The hep-ph-topic-boost skill suggests phrases and weights to lift a given paper. |
+| `TOPIC_GATE` | `0.05` | Topic gate (see "Topic gate" above): scores are multiplied by min(1, topic fit / this). Higher is stricter; `0` turns the gate off and the topic map is not built. |
+| `TOPICS_MAX_AGE` | `365` | Days before the topic map is rebuilt. Run the workflow with "Rebuild the topic map" ticked to rebuild it at once. |
 | `TOPIC_HALF_LIFE` | `5` | Recent topics weigh more: in the shared-topics part of the score, a paper's use of a phrase counts half as much every this many years (`0` turns it off). Only the topic weights change, not the network. |
 
 The times of the daily runs (21:17 Bogotá, and the 08:17 backup) are the one setting that cannot be a
@@ -102,5 +132,7 @@ network file, then hep-ph-network-match ranks a day's listing against it. No for
 
 ```bash
 python3 -I tools/build_network.py --author-recid 991924 --out network_991924.json   # 10–25 min
-python3 -I tools/build_site.py --network network_991924.json --site site --days 5
+pip install citation-topics python-igraph leidenalg                                  # only for the topic map
+python3 tools/build_topics.py --network network_991924.json --out topics_991924.json  # about 20 min, once a year
+python3 -I tools/build_site.py --network network_991924.json --topics topics_991924.json --site site --days 5
 ```
