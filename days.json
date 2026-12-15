@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-15",
+  "page": "hep-ph-2026-12-15.html",
+  "built": "2026-12-15",
+  "code": "3a4f145764ee",
+  "nlist": 145,
+  "nrel": 18,
+  "top": [
+   {
+    "arxiv": "2609.07451",
+    "title": "LZ nuclear recoil event from inelastic singlet-doublet scalar dark matter",
+    "score": 62.7,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.19889",
+    "title": "The Anatomy of Electroweak Symmetry Breaking: The Higgs sector after the LHC",
+    "score": 52.9,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.20619",
+    "title": "Revisiting Inert Doublet in the Light of Dark Matter, Collider and Gravitational Waves",
+    "score": 44.1,
+    "section": "new"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "page": "hep-ph-2026-12-14.html",
+  "built": "2026-12-15",
+  "code": "3a4f145764ee",
+  "nlist": 78,
+  "nrel": 7,
+  "top": [
+   {
+    "arxiv": "2512.17903",
+    "title": "Feasibility to probe the dynamical scotogenic model at the LHC",
+    "score": 80.7,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2607.28549",
+    "title": "Three Texture Zeros in the Hermitian Dirac sector within Type-I Seesaw Mechanism",
+    "score": 43.9,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2606.13983",
+    "title": "Connecting DUNE to UV models through an EFT pipeline",
+    "score": 35.2,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "page": "hep-ph-2026-12-11.html",
   "built": "2026-12-13",
