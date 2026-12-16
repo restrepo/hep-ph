@@ -20,8 +20,8 @@
 "3193100",
 "1692611",
 "1605577",
-"1489221",
 "1445014",
+"1489221",
 "822544",
 "875754",
 "1501489"
@@ -86,8 +86,8 @@
 "citR": [],
 "citE": [
 "1473845",
-"3193100",
 "1699542",
+"3193100",
 "1724453",
 "1494411",
 "1501489",
@@ -2515,7 +2515,7 @@
 "Ralf M. Konietzka",
 "Christopher S. Reynolds",
 "Toby Wallage",
-"Alessandro Pecca",
+"Alessandro Peca",
 "Florian Pacaud"
 ],
 "abstract": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{aγ}$ for very-light ALPs (masses $m_\\mathrm{a}<{10}^{-12} \\ \\mathrm{eV}$). With its improved collecting area and spectral resolution, $NewAthena$ is positioned to extend searches for ALPs beyond current capabilities. We investigate the sensitivity of $NewAthena$/X-IFU to photon-ALP interactions using a simulated $200 \\ \\mathrm{ks}$ observation of NGC 1275, the central AGN of the Perseus cluster. We consider four prescriptions for the ICM magnetic field: two literature cell-based models and two novel prescriptions based on a magnetohydrodynamic (MHD) simulation of an idealized cluster merger (at both pre-merger and post-merger stages). From nondetections of ALP-induced spectral distortions, we find that all photon-ALP strengths $g_\\mathrm{aγ} > (2.0 - 2.5)\\times10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the cell-based models and $g_\\mathrm{aγ} > 4.0\\times 10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the MHD models will be excluded for masses $m_\\mathrm{a} \\leq 10^{-12} \\ \\mathrm{eV}$ at the 99.7% level, exceeding the current best bounds from $Chandra$/Grating observations. The MHD models suggest that ALPs are sensitive to non-Gaussianities in the ICM magnetic field. We also motivate future searches for very-light ALPs with several cluster-hosted AGN, with possible implications for ALP DM.",
@@ -7017,15 +7017,15 @@
 "section": "replacement",
 "recid": "3181839",
 "src": "INSPIRE",
-"nref": 39,
+"nref": 20,
 "title": "The next-to-next-to-leading order BFKL eigenvalue at odd conformal spin in planar N=4 super Yang-Mills",
 "authors": [
 "Alex Prygarin",
 "Claudelle Capasia Madjuogang Sandeu"
 ],
 "abstract": "We derive the color-singlet three-loop BFKL eigenvalue of planar N=4 super Yang-Mills in closed form at every odd conformal spin from the three-loop kernel of Caron-Huot and Herranen. The closed form follows from pairing terms at opposite arguments and contains finitely many terms at each spin and one Mellin transform. We find poles of order five in the eigenvalue at the symmetric energy scale, obtain intercepts that agree exactly with the values from the Quantum Spectral Curve at odd spins through 91, and reproduce the known spin-one result. We use the closed form to determine the three-loop term of each odd-spin trajectory beyond its intercept (the eigenvalue as a function of the variable that fixes the scaling dimension gives the trajectory) and propose testing the three-loop term of each odd-spin trajectory with a future Quantum Spectral Curve calculation for the odd spins above one, away from the intercept.",
-"fit": 0.007,
-"gate": 0.14,
+"fit": 0.006,
+"gate": 0.13,
 "citR": [],
 "citE": [],
 "topR": [
@@ -7044,16 +7044,16 @@
 ],
 "topE": [
 [
-0.013,
+0.014,
+"2817040"
+],
+[
+0.012,
 "1688995"
 ],
 [
-0.012,
-"2815040"
-],
-[
-0.012,
-"2817040"
+0.008,
+"2946993"
 ]
 ],
 "isme": false,

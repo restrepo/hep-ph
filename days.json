@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-16",
+  "page": "hep-ph-2026-12-16.html",
+  "built": "2026-12-16",
+  "code": "3a4f145764ee",
+  "nlist": 98,
+  "nrel": 13,
+  "top": [
+   {
+    "arxiv": "2612.23207",
+    "title": "From Anarchy to Order: The Case of the Zee-Babu Model",
+    "score": 51.5,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.23187",
+    "title": "Electroweak phase transition in the presence of a two-component Dark Matter",
+    "score": 49.4,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.23810",
+    "title": "Displaced $eμ$ Vertices and Precision Timing as a Probe of the Dark Linear Seesaw at the HL-LHC",
+    "score": 47.2,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "page": "hep-ph-2026-12-15.html",
-  "built": "2026-12-15",
+  "built": "2026-12-16",
   "code": "3a4f145764ee",
   "nlist": 145,
   "nrel": 18,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-14",
   "page": "hep-ph-2026-12-14.html",
-  "built": "2026-12-15",
+  "built": "2026-12-16",
   "code": "3a4f145764ee",
   "nlist": 78,
   "nrel": 7,
