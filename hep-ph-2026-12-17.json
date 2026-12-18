@@ -19,8 +19,8 @@
 "citR": [],
 "citE": [
 "3183927",
-"3092811",
 "2895281",
+"3092811",
 "2614221",
 "2779468",
 "2668911",
@@ -1922,7 +1922,7 @@
 "section": "cross",
 "recid": "3243759",
 "src": "INSPIRE",
-"nref": 58,
+"nref": 63,
 "title": "The Limits of Ohmic Electromagnetism: Neutrality, Locality and Microcausality",
 "authors": [
 "Thomas Colas",
@@ -1951,11 +1951,11 @@
 ],
 "topE": [
 [
-0.043,
+0.041,
 "2743646"
 ],
 [
-0.022,
+0.021,
 "2923681"
 ],
 [
@@ -2328,63 +2328,6 @@
 "score": 2.8
 },
 {
-"arxiv": "2601.19844",
-"section": "replacement",
-"recid": "3112043",
-"src": "INSPIRE",
-"nref": 42,
-"title": "Oscillating Resonances: Imprints of ultralight dark matter at colliders",
-"authors": [
-"Martin Bauer",
-"Sreemanti Chakraborti"
-],
-"abstract": "In models where ultralight fields constitute dark matter, the misalignment mechanism leads to coherent, low-amplitude oscillations in fundamental constants. This effect arises from effective operators that couple dark matter to Standard Model fields. We present different models that can induce these effective operators by integrating out a mediator field. For mediator masses within the reach of collider searches, an alternative way to discover ultralight dark matter is to search for a resonance. Due to being a mediator to dark matter, the mass of the mediator oscillates. The resonance therefore, should not appear as a single isolated peak, but is smeared out once data is averaged over an oscillation cycle or more. Remarkably, the oscillation period and amplitude are in the range of current and future collider searches, even though constraints from atomic clocks probing variations of the fine-structure constant and the electron mass are very strong. We recast existing searches and projections from Belle II, LHCb and SHiP for an `oscillating resonance', and discuss how the periodicity of the signal can be used to reconstruct the peak from mass-binned data. We further show that time-stamped data would allow to unfold the signal via a fast Fourier transform and determine the significance of the signal for different background levels. The discovery of an oscillating resonance at a collider, with characteristics as predicted in ultralight dark matter scenarios, would constitute a powerful probe of dark matter's underlying nature.",
-"fit": 0.085,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.014,
-"2855387"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-]
-],
-"topE": [
-[
-0.023,
-"2815040"
-],
-[
-0.021,
-"2729248"
-],
-[
-0.019,
-"2830035"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.03,
-0.07,
-0.0,
-0.07
-],
-"score": 2.7
-},
-{
 "arxiv": "2612.10281",
 "section": "replacement",
 "recid": "3239291",
@@ -2495,6 +2438,63 @@
 0.07,
 0.0,
 0.0
+],
+"score": 2.5
+},
+{
+"arxiv": "2601.19844",
+"section": "replacement",
+"recid": "3112043",
+"src": "INSPIRE",
+"nref": 48,
+"title": "Oscillating Resonances: Imprints of ultralight dark matter at colliders",
+"authors": [
+"Martin Bauer",
+"Sreemanti Chakraborti"
+],
+"abstract": "In models where ultralight fields constitute dark matter, the misalignment mechanism leads to coherent, low-amplitude oscillations in fundamental constants. This effect arises from effective operators that couple dark matter to Standard Model fields. We present different models that can induce these effective operators by integrating out a mediator field. For mediator masses within the reach of collider searches, an alternative way to discover ultralight dark matter is to search for a resonance. Due to being a mediator to dark matter, the mass of the mediator oscillates. The resonance therefore, should not appear as a single isolated peak, but is smeared out once data is averaged over an oscillation cycle or more. Remarkably, the oscillation period and amplitude are in the range of current and future collider searches, even though constraints from atomic clocks probing variations of the fine-structure constant and the electron mass are very strong. We recast existing searches and projections from Belle II, LHCb and SHiP for an `oscillating resonance', and discuss how the periodicity of the signal can be used to reconstruct the peak from mass-binned data. We further show that time-stamped data would allow to unfold the signal via a fast Fourier transform and determine the significance of the signal for different background levels. The discovery of an oscillating resonance at a collider, with characteristics as predicted in ultralight dark matter scenarios, would constitute a powerful probe of dark matter's underlying nature.",
+"fit": 0.085,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.013,
+"2855387"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+]
+],
+"topE": [
+[
+0.021,
+"2815040"
+],
+[
+0.019,
+"2729248"
+],
+[
+0.018,
+"2830035"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.03,
+0.06,
+0.0,
+0.07
 ],
 "score": 2.5
 },
