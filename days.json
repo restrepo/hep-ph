@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-18",
+  "page": "hep-ph-2026-12-18.html",
+  "built": "2026-12-18",
+  "code": "3a4f145764ee",
+  "nlist": 109,
+  "nrel": 14,
+  "top": [
+   {
+    "arxiv": "2612.28731",
+    "title": "Unifying flavor hierarchies, neutrino masses, and dark matter",
+    "score": 53.7,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.27388",
+    "title": "Neutrino masses from inelastic dark matter in light of LZ",
+    "score": 51.7,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.28295",
+    "title": "A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model",
+    "score": 34.9,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "page": "hep-ph-2026-12-17.html",
-  "built": "2026-12-17",
+  "built": "2026-12-18",
   "code": "3a4f145764ee",
   "nlist": 104,
   "nrel": 14,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-16",
   "page": "hep-ph-2026-12-16.html",
-  "built": "2026-12-17",
+  "built": "2026-12-18",
   "code": "3a4f145764ee",
   "nlist": 98,
   "nrel": 13,

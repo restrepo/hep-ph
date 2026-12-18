@@ -21,8 +21,8 @@
 "3183927",
 "3092811",
 "2895281",
-"2779468",
 "2614221",
+"2779468",
 "2668911",
 "3193100",
 "1929060"
@@ -1930,7 +1930,7 @@
 "Eren Firat",
 "Enrico Pajer"
 ],
-"abstract": "Two familiar descriptions of electromagnetism in an Ohmic conductor are the first-order theory of magnetic diffusion and Maxwell's theory coupled to charge density. Here we investigate an intermediate description retaining only the two second-order photon polarizations, within the recently proposed framework of open electromagnetism. While the resulting ''Ohmic electromagnetism'' obeys standard gauge invariance, it is only manifestly local in terms of new advanced variables that transform according to a deformed advanced gauge symmetry. From microcausality we derive a general constraint on the response of spinning fields and show that Ohmic electromagnetism violates it unless one excludes certain longitudinal electric sources. Next we consider the Crossley-Glorioso-Liu theory and show that there is no kinematic regime where charge relaxation can be gapped while both photon modes are retained. However, whenever the theory is tuned to allow for a consistent truncation to the neutral sector, that truncation matches Ohmic electromagnetism. We conclude that Ohmic electromagnetism is not a microcausal EFT but may be useful as a consistent neutral truncation. Non-Ohmic open electromagnetism remains a viable class of low-energy EFTs.",
+"abstract": "Two familiar descriptions of electromagnetism in an Ohmic conductor are the first-order theory of magnetic diffusion and Maxwell's theory coupled to charge density. Here we investigate an intermediate description retaining only the two second-order photon polarizations, within the recently proposed framework of open electromagnetism. While the resulting ''Ohmic electromagnetism'' obeys standard gauge invariance, it is only manifestly local in terms of new advanced variables that transform according to a deformed advanced gauge symmetry. We show that Ohmic electromagnetism violates a microcausality constraint on the electric response unless one excludes certain longitudinal electric sources. Next we consider the Crossley-Glorioso-Liu theory and show that there is no kinematic regime where charge relaxation can be gapped while both photon modes are retained. However, whenever the theory is tuned to allow for a consistent truncation to the neutral sector, that truncation matches Ohmic electromagnetism. We conclude that Ohmic electromagnetism is not a microcausal EFT but may be useful as a consistent neutral truncation. Non-Ohmic open electromagnetism remains a viable class of low-energy EFTs.",
 "fit": 0.061,
 "gate": 1.0,
 "citR": [],
@@ -2980,6 +2980,7 @@
 "authors": [
 "Nicola Bortolotti",
 "Catalina Curceanu",
+"Matthias Laubenstein",
 "Jinglong Liu",
 "Antonino Marciano",
 "Kristian Piscicchia"
@@ -4339,7 +4340,7 @@
 "section": "replacement",
 "recid": "3161746",
 "src": "INSPIRE",
-"nref": 44,
+"nref": 43,
 "title": "Tensor molecule $J/ψJ/ψ$: A candidate to the resonance $X(6200) $",
 "authors": [
 "S. S. Agaev",
@@ -4377,7 +4378,7 @@
 "2817040"
 ],
 [
-0.01,
+0.011,
 "3193100"
 ]
 ],
