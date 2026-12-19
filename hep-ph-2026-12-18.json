@@ -983,8 +983,8 @@
 {
 "arxiv": "2612.27464",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
+"recid": "3245543",
+"src": "INSPIRE",
 "nref": 28,
 "title": "Dumbbells in the two-Higgs-doublet model",
 "authors": [
@@ -995,7 +995,7 @@
 "Adam K. Thomasson"
 ],
 "abstract": "We study monopole--antimonopole pairs, or dumbbells, in the two-Higgs-doublet model with an $\\mathrm{SO}(3)_{\\mathrm{HF}}$-symmetric scalar potential. Using isolated monopole solutions, we construct a dumbbell ansatz parametrised by the separation $d$ and independent twists in the Higgs-family and weak sectors, $γ_H$ and $γ_W$. We identify distinctly different behaviour in the global and gauged versions of the model. Global configurations exhibit examples of attractive, repulsive, and static evolution over the simulated interval, with minimal twist evolution. Gauging the weak sector permits appreciable weak-twist evolution while retaining both repulsive and attractive behaviour. With both sectors gauged, the pairs reorient towards a preferred region represented by approximately opposite twists and ultimately contract, although the initial evolution can still be repulsive. We interpret these dynamics using the static energy landscape of our ansatz and analytic expressions for the leading contributions, providing a qualitative explanation for the observed evolution.",
-"fit": 0.244,
+"fit": 0.242,
 "gate": 1.0,
 "citR": [],
 "citE": [
@@ -1007,7 +1007,7 @@
 "2690106"
 ],
 [
-0.026,
+0.025,
 "2030200"
 ],
 [
@@ -1017,15 +1017,15 @@
 ],
 "topE": [
 [
-0.079,
+0.078,
 "2639394"
 ],
 [
-0.047,
+0.046,
 "2149989"
 ],
 [
-0.045,
+0.044,
 "2815355"
 ]
 ],
@@ -1036,11 +1036,11 @@
 "parts": [
 0.06,
 0.12,
-0.23,
+0.22,
 0.0,
 0.0
 ],
-"score": 9.2
+"score": 9.0
 },
 {
 "arxiv": "2604.27376",
