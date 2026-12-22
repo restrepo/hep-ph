@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-22",
+  "page": "hep-ph-2026-12-22.html",
+  "built": "2026-12-22",
+  "code": "3a4f145764ee",
+  "nlist": 177,
+  "nrel": 35,
+  "top": [
+   {
+    "arxiv": "1903.03616",
+    "title": "Dark Matter through the Higgs portal",
+    "score": 61.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.33051",
+    "title": "Matching scotogenic seesaw model onto SMEFT extended with new light particles",
+    "score": 60.6,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.32037",
+    "title": "Kinematic Footprints of New Physics in the Four-Fold Angular Distribution of $B^-\\to D^{*0}(\\to Dπ)\\,τ^-\\barν_τ$",
+    "score": 57.4,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "page": "hep-ph-2026-12-21.html",
   "built": "2026-12-22",
