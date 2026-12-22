@@ -40,7 +40,7 @@
 ],
 "topE": [
 [
-0.115,
+0.116,
 "2793703"
 ],
 [
@@ -110,11 +110,11 @@
 ],
 "topE": [
 [
-0.53,
+0.531,
 "3202840"
 ],
 [
-0.277,
+0.278,
 "3201080"
 ],
 [
@@ -137,7 +137,7 @@
 0.0,
 0.55
 ],
-"score": 47.8
+"score": 47.9
 },
 {
 "arxiv": "2612.28295",
@@ -177,7 +177,7 @@
 "3219721"
 ],
 [
-0.195,
+0.196,
 "2862278"
 ],
 [
@@ -374,7 +374,7 @@
 "1607572"
 ],
 [
-0.037,
+0.038,
 "1365306"
 ],
 [
@@ -384,7 +384,7 @@
 ],
 "topE": [
 [
-0.056,
+0.057,
 "1589847"
 ],
 [
@@ -498,14 +498,14 @@
 "section": "replacement",
 "recid": "3183181",
 "src": "INSPIRE",
-"nref": 86,
+"nref": 106,
 "title": "Direct constraints on the universal-coefficient $ν$SMEFT from heavy-neutrino searches at the LHC",
 "authors": [
 "Lucía Duarte",
 "Agustín Guillenea"
 ],
 "abstract": "The observation of neutrino oscillations and masses motivates extensions of the Standard Model containing right-handed neutrinos. If additional new physics exists at scales beyond the direct reach of present experiments, its effects can be systematically described within the neutrino Standard Model Effective Field Theory ($ν$SMEFT). In this framework, heavy neutral leptons provide a promising target for collider searches. In this work, we reinterpret a CMS search for heavy Majorana neutrinos in the same-sign dimuon plus two jets final state to constrain the parameter space of the dimension-six $ν$SMEFT. Using a recast of the experimental analysis, we present results for both a pure universal-coefficient benchmark and a benchmark incorporating neutrinoless double-beta-decay bounds. For heavy-neutrino masses in the range $200~\\mathrm{GeV} \\le m_N \\le 15~\\mathrm{TeV}$, the observed upper limits on the effective coupling strength range from $6 \\times10^{-7}\\,\\mathrm{GeV}^{-2}$ to $2\\times10^{-6}\\,\\mathrm{GeV}^{-2}$. These results constitute the first experimental exclusion limits on the universal-coefficient $ν$SMEFT parameter space scenario obtained from a recast of an LHC heavy-neutrino search.",
-"fit": 0.147,
+"fit": 0.141,
 "gate": 1.0,
 "citR": [],
 "citE": [
@@ -513,29 +513,29 @@
 ],
 "topR": [
 [
-0.055,
+0.048,
 "1615477"
 ],
 [
-0.031,
+0.027,
 "1671831"
 ],
 [
-0.029,
+0.026,
 "1686334"
 ]
 ],
 "topE": [
 [
-0.245,
+0.287,
 "2088431"
 ],
 [
-0.141,
+0.14,
 "3073459"
 ],
 [
-0.118,
+0.139,
 "2751564"
 ]
 ],
@@ -547,12 +547,12 @@
 "watch": [],
 "parts": [
 0.06,
-0.16,
-0.7,
+0.14,
+0.82,
 0.0,
 0.34
 ],
-"score": 20.8
+"score": 21.9
 },
 {
 "arxiv": "2609.25229",
@@ -610,7 +610,7 @@
 0.0,
 0.07
 ],
-"score": 20.2
+"score": 20.1
 },
 {
 "arxiv": "2612.27390",
@@ -675,9 +675,9 @@
 0.09,
 0.26,
 0.0,
-0.5
+0.49
 ],
-"score": 15.6
+"score": 15.5
 },
 {
 "arxiv": "2612.28213",
@@ -794,9 +794,9 @@
 0.05,
 0.52,
 0.0,
-0.24
+0.23
 ],
-"score": 11.8
+"score": 11.7
 },
 {
 "arxiv": "2612.28640",
@@ -1136,7 +1136,7 @@
 ],
 "topE": [
 [
-0.057,
+0.056,
 "2813804"
 ],
 [
@@ -1170,7 +1170,8 @@
 "title": "Origin of cosmological neutrino mass bounds II: the power of matter",
 "authors": [
 "T. Bertólez-Martínez",
-"I. Esteban. R. Hajjar",
+"I. Esteban",
+"R. Hajjar",
 "O. Mena",
 "J. Salvado"
 ],
@@ -1260,7 +1261,7 @@
 "2862278"
 ],
 [
-0.121,
+0.12,
 "2807770"
 ],
 [
@@ -1342,7 +1343,63 @@
 0.0,
 0.08
 ],
-"score": 8.0
+"score": 7.9
+},
+{
+"arxiv": "2612.27988",
+"section": "new",
+"recid": "3244903",
+"src": "INSPIRE",
+"nref": 52,
+"title": "One-Loop Renormalization of Lepton-Number-Violating Higgs Effective Field Theory with Custodial Symmetry Breaking",
+"authors": [
+"Huayang Song"
+],
+"abstract": "We calculate the one-loop divergences of Higgs effective field theory (HEFT) with lepton-number violation (LNV) and custodial symmetry breaking at leading order (LO) using the background-field method and the super-heat-kernel expansion. We derive the functional renormalization-group equations (RGEs) for the LO Lagrangian and the beta functions of the next-to-leading-order operators with LO insertions through $\\mathcal O(p^4)$ in both the lepton-number-conserving and LNV sectors. We find that Majorana interactions break custodial symmetry in the scalar metric under RG evolution even for vanishing hypercharge coupling and can generate four-lepton interactions with $|ΔL|=4$. In the Standard Model effective field theory (SMEFT) limit, we recover the Weinberg and double-Weinberg running and selected dimension-seven contributions. Furthermore, we obtain the one-loop self-mixing of nonderivative Majorana operators with Standard Model couplings at odd canonical dimensions $d\\geq9$. We also derive the dimension-ten $|ΔL|=4$ sources from nonderivative Majorana interactions for a flat scalar metric and the direct contributions from scalar-metric deformations.",
+"fit": 0.219,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.025,
+"2690106"
+],
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+]
+],
+"topE": [
+[
+0.14,
+"2163299"
+],
+[
+0.098,
+"2630211"
+],
+[
+0.071,
+"3213801"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.06,
+0.4,
+0.0,
+0.0
+],
+"score": 7.8
 },
 {
 "arxiv": "2612.28462",
@@ -1399,63 +1456,7 @@
 0.08,
 0.21,
 0.0,
-0.25
-],
-"score": 7.9
-},
-{
-"arxiv": "2612.27988",
-"section": "new",
-"recid": "3244903",
-"src": "INSPIRE",
-"nref": 52,
-"title": "One-Loop Renormalization of Lepton-Number-Violating Higgs Effective Field Theory with Custodial Symmetry Breaking",
-"authors": [
-"Huayang Song"
-],
-"abstract": "We calculate the one-loop divergences of Higgs effective field theory (HEFT) with lepton-number violation (LNV) and custodial symmetry breaking at leading order (LO) using the background-field method and the super-heat-kernel expansion. We derive the functional renormalization-group equations (RGEs) for the LO Lagrangian and the beta functions of the next-to-leading-order operators with LO insertions through $\\mathcal O(p^4)$ in both the lepton-number-conserving and LNV sectors. We find that Majorana interactions break custodial symmetry in the scalar metric under RG evolution even for vanishing hypercharge coupling and can generate four-lepton interactions with $|ΔL|=4$. In the Standard Model effective field theory (SMEFT) limit, we recover the Weinberg and double-Weinberg running and selected dimension-seven contributions. Furthermore, we obtain the one-loop self-mixing of nonderivative Majorana operators with Standard Model couplings at odd canonical dimensions $d\\geq9$. We also derive the dimension-ten $|ΔL|=4$ sources from nonderivative Majorana interactions for a flat scalar metric and the direct contributions from scalar-metric deformations.",
-"fit": 0.219,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.025,
-"2690106"
-],
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-]
-],
-"topE": [
-[
-0.14,
-"2163299"
-],
-[
-0.098,
-"2630211"
-],
-[
-0.071,
-"3213801"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.06,
-0.4,
-0.0,
-0.0
+0.24
 ],
 "score": 7.8
 },
@@ -1553,12 +1554,12 @@
 "3095799"
 ],
 [
-0.037,
-"2762216"
+0.051,
+"3173050"
 ],
 [
-0.037,
-"2932612"
+0.038,
+"2762216"
 ]
 ],
 "isme": false,
@@ -1573,7 +1574,7 @@
 0.02,
 0.16,
 0.0,
-0.24
+0.23
 ],
 "score": 7.5
 },
@@ -1698,7 +1699,7 @@
 0.0,
 0.07
 ],
-"score": 6.5
+"score": 6.6
 },
 {
 "arxiv": "2611.23020",
@@ -1911,16 +1912,16 @@
 ],
 "topE": [
 [
-0.092,
+0.089,
 "1992028"
 ],
 [
-0.085,
+0.083,
 "1989085"
 ],
 [
-0.018,
-"1362180"
+0.045,
+"3241902"
 ]
 ],
 "isme": false,
@@ -1934,7 +1935,7 @@
 0.0,
 0.07
 ],
-"score": 5.3
+"score": 5.2
 },
 {
 "arxiv": "2606.29626",
@@ -1995,7 +1996,7 @@
 0.0,
 0.38
 ],
-"score": 5.3
+"score": 5.2
 },
 {
 "arxiv": "2612.27342",
@@ -2049,7 +2050,7 @@
 "parts": [
 0.0,
 0.01,
-0.28,
+0.27,
 0.0,
 0.07
 ],
@@ -2234,6 +2235,63 @@
 "score": 4.9
 },
 {
+"arxiv": "2612.29193",
+"section": "new",
+"recid": "3244997",
+"src": "INSPIRE",
+"nref": 49,
+"title": "Yukawa-induced one-loop corrections to inflaton decay and its gravitational-wave background",
+"authors": [
+"Keyun Wu",
+"AlexKen Lee"
+],
+"abstract": "We present an initial study of Yukawa-induced one-loop effects on stochastic gravitational waves (GWs) from inflaton decay, testing the radiative stability of a standard reheating source. For a scalar inflaton coupled to Dirac fermions, we calculate the corrections to the two-body decay width and the three-body graviton-energy spectrum. For the benchmarks considered, tree--loop interference suppresses both rates, with stronger suppression at larger Yukawa coupling. The relative corrections are nearly equal over most of the sampled graviton-energy range and largely cancel in the graviton spectrum normalized by the two-body width, leaving a small residual of either sign. We incorporate the corrected rates into the coupled Boltzmann and Friedmann equations and evolve the tree-level and loop-corrected systems separately through continuous reheating and residual inflaton decays. This includes changes in the inflaton lifetime, emission history, and graviton redshift. For the weak-coupling reheating benchmarks, the resulting present-day GW spectra remain nearly indistinguishable on logarithmic axes. These results provide a quantitative benchmark for the radiative robustness of inflaton-decay GW predictions in the studied regime.",
+"fit": 0.094,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.021,
+"2855387"
+],
+[
+0.011,
+"1746620"
+],
+[
+0.01,
+"1365306"
+]
+],
+"topE": [
+[
+0.049,
+"3173050"
+],
+[
+0.042,
+"2940264"
+],
+[
+0.025,
+"2625199"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.06,
+0.14,
+0.0,
+0.08
+],
+"score": 4.7
+},
+{
 "arxiv": "2612.28406",
 "section": "new",
 "recid": "3244953",
@@ -2258,7 +2316,7 @@
 "2855387"
 ],
 [
-0.011,
+0.01,
 "1746620"
 ],
 [
@@ -2273,11 +2331,11 @@
 ],
 [
 0.026,
-"2628447"
+"3173050"
 ],
 [
-0.024,
-"1923685"
+0.026,
+"2628447"
 ]
 ],
 "isme": false,
@@ -2292,63 +2350,6 @@
 0.0
 ],
 "score": 4.6
-},
-{
-"arxiv": "2612.29193",
-"section": "new",
-"recid": "3244997",
-"src": "INSPIRE",
-"nref": 49,
-"title": "Yukawa-induced one-loop corrections to inflaton decay and its gravitational-wave background",
-"authors": [
-"Keyun Wu",
-"AlexKen Lee"
-],
-"abstract": "We present an initial study of Yukawa-induced one-loop effects on stochastic gravitational waves (GWs) from inflaton decay, testing the radiative stability of a standard reheating source. For a scalar inflaton coupled to Dirac fermions, we calculate the corrections to the two-body decay width and the three-body graviton-energy spectrum. For the benchmarks considered, tree--loop interference suppresses both rates, with stronger suppression at larger Yukawa coupling. The relative corrections are nearly equal over most of the sampled graviton-energy range and largely cancel in the graviton spectrum normalized by the two-body width, leaving a small residual of either sign. We incorporate the corrected rates into the coupled Boltzmann and Friedmann equations and evolve the tree-level and loop-corrected systems separately through continuous reheating and residual inflaton decays. This includes changes in the inflaton lifetime, emission history, and graviton redshift. For the weak-coupling reheating benchmarks, the resulting present-day GW spectra remain nearly indistinguishable on logarithmic axes. These results provide a quantitative benchmark for the radiative robustness of inflaton-decay GW predictions in the studied regime.",
-"fit": 0.094,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.022,
-"2855387"
-],
-[
-0.011,
-"1746620"
-],
-[
-0.01,
-"1365306"
-]
-],
-"topE": [
-[
-0.043,
-"2940264"
-],
-[
-0.026,
-"2625199"
-],
-[
-0.023,
-"1778927"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.06,
-0.12,
-0.0,
-0.08
-],
-"score": 4.5
 },
 {
 "arxiv": "2612.27489",
@@ -2385,7 +2386,7 @@
 ],
 "topE": [
 [
-0.054,
+0.053,
 "3237429"
 ],
 [
@@ -2393,7 +2394,7 @@
 "3174071"
 ],
 [
-0.033,
+0.032,
 "3206672"
 ]
 ],
@@ -2404,67 +2405,11 @@
 "parts": [
 0.06,
 0.02,
-0.16,
+0.15,
 0.0,
 0.0
 ],
 "score": 4.2
-},
-{
-"arxiv": "2612.27889",
-"section": "new",
-"recid": "3244904",
-"src": "INSPIRE",
-"nref": 19,
-"title": "Combinatorial counting of the number of Feynman graphs in any physical models",
-"authors": [
-"Toshiaki Kaneko"
-],
-"abstract": "A combinatorial method is presented for counting unweighted number of all Feynman graphs, connected and disconnected, for any physical process under any physics model. This method generalizes standard one limited to ``topology graphs''. An method of counting the number of connected Feynman graphs is also presented. Example calculations are shown for a model with two scalar fields and for QCD with one quark. These methods, combined with field theoretic methods of counting the number of Feynman graphs weighted by symmetry factors, will be indispensable tools for checking the validity of Feynman graph generators.",
-"fit": 0.086,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.023,
-"1746620"
-],
-[
-0.019,
-"2855387"
-],
-[
-0.0,
-"926166"
-]
-],
-"topE": [
-[
-0.047,
-"1923685"
-],
-[
-0.04,
-"2065775"
-],
-[
-0.021,
-"2090218"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.07,
-0.14,
-0.0,
-0.0
-],
-"score": 4.0
 },
 {
 "arxiv": "2612.00505",
@@ -2505,8 +2450,8 @@
 "813721"
 ],
 [
-0.023,
-"2625199"
+0.03,
+"3173050"
 ]
 ],
 "isme": false,
@@ -2521,6 +2466,62 @@
 0.0
 ],
 "score": 4.0
+},
+{
+"arxiv": "2612.27889",
+"section": "new",
+"recid": "3244904",
+"src": "INSPIRE",
+"nref": 19,
+"title": "Combinatorial counting of the number of Feynman graphs in any physical models",
+"authors": [
+"Toshiaki Kaneko"
+],
+"abstract": "A combinatorial method is presented for counting unweighted number of all Feynman graphs, connected and disconnected, for any physical process under any physics model. This method generalizes standard one limited to ``topology graphs''. An method of counting the number of connected Feynman graphs is also presented. Example calculations are shown for a model with two scalar fields and for QCD with one quark. These methods, combined with field theoretic methods of counting the number of Feynman graphs weighted by symmetry factors, will be indispensable tools for checking the validity of Feynman graph generators.",
+"fit": 0.086,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.023,
+"1746620"
+],
+[
+0.019,
+"2855387"
+],
+[
+0.0,
+"926166"
+]
+],
+"topE": [
+[
+0.047,
+"1923685"
+],
+[
+0.04,
+"2065775"
+],
+[
+0.022,
+"3173050"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.06,
+0.13,
+0.0,
+0.0
+],
+"score": 3.9
 },
 {
 "arxiv": "2612.29088",
@@ -2564,7 +2565,7 @@
 "1710056"
 ],
 [
-0.017,
+0.016,
 "392581"
 ],
 [
@@ -2584,6 +2585,77 @@
 0.0
 ],
 "score": 3.9
+},
+{
+"arxiv": "2610.37751",
+"section": "replacement",
+"recid": "3220059",
+"src": "INSPIRE",
+"nref": 119,
+"title": "A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation",
+"authors": [
+"Julian B. Muñoz",
+"John Chisholm",
+"Seiji Fujimoto",
+"Tiger Yu-Yang Hsiao",
+"Kristen B. W. McQuinn",
+"Priyamvada Natarajan",
+"A. Saldana-Lopez",
+"Hakim Atek",
+"Arghyadeep Basu",
+"Danielle Berg",
+"Ryan Endsley",
+"Lukas J. Furtak",
+"Damien Korber",
+"Rohan P. Naidu",
+"Richard Pan",
+"Daniel Schaerer"
+],
+"abstract": "While we have a solid understanding of how dark matter (DM) behaves during recombination ($z\\sim 10^3$) and in the late universe ($z\\lesssim$ a few), much less is known about intermediate times, when the first galaxies formed. These galaxies provide a powerful handle on DM through structure formation, as halos have to exist to host luminous sources. Here we use recent determinations of the UV luminosity function from the James Webb Space Telescope (JWST) GLIMPSE lensing program, along with legacy Hubble and Subaru data, to test the small-scale behavior of DM during the epoch of reionization ($z\\sim 7$). Marginalizing over astrophysical uncertainties, we find the matter power spectrum to be consistent with the cold-DM prediction down to sub-Mpc scales, with 1$σ$ uncertainties of 0.2 dex at $k=3-9 \\, \\rm Mpc^{-1}$ and 0.5 dex at $k=9-27 \\, \\rm Mpc^{-1}$, the smallest scales probed at these early times. For thermal-relic warm DM we constrain $m_{\\rm WDM} > 3.2\\, \\rm keV$ (95% CL), independent of lower-$z$ probes. Our results test small-scale structure formation in a new redshift window and demonstrate the promise of JWST to constrain the nature of DM.",
+"fit": 0.059,
+"gate": 1.0,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.011,
+"677884"
+],
+[
+0.01,
+"793723"
+],
+[
+0.002,
+"1686334"
+]
+],
+"topE": [
+[
+0.041,
+"2719600"
+],
+[
+0.023,
+"2735843"
+],
+[
+0.016,
+"2621240"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.03,
+0.12,
+0.0,
+0.07
+],
+"score": 3.5
 },
 {
 "arxiv": "2612.26691",
@@ -2644,78 +2716,7 @@
 0.0,
 0.18
 ],
-"score": 3.6
-},
-{
-"arxiv": "2610.37751",
-"section": "replacement",
-"recid": "3220059",
-"src": "INSPIRE",
-"nref": 119,
-"title": "A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation",
-"authors": [
-"Julian B. Muñoz",
-"John Chisholm",
-"Seiji Fujimoto",
-"Tiger Yu-Yang Hsiao",
-"Kristen B. W. McQuinn",
-"Priyamvada Natarajan",
-"A. Saldana-Lopez",
-"Hakim Atek",
-"Arghyadeep Basu",
-"Danielle Berg",
-"Ryan Endsley",
-"Lukas J. Furtak",
-"Damien Korber",
-"Rohan P. Naidu",
-"Richard Pan",
-"Daniel Schaerer"
-],
-"abstract": "While we have a solid understanding of how dark matter (DM) behaves during recombination ($z\\sim 10^3$) and in the late universe ($z\\lesssim$ a few), much less is known about intermediate times, when the first galaxies formed. These galaxies provide a powerful handle on DM through structure formation, as halos have to exist to host luminous sources. Here we use recent determinations of the UV luminosity function from the James Webb Space Telescope (JWST) GLIMPSE lensing program, along with legacy Hubble and Subaru data, to test the small-scale behavior of DM during the epoch of reionization ($z\\sim 7$). Marginalizing over astrophysical uncertainties, we find the matter power spectrum to be consistent with the cold-DM prediction down to sub-Mpc scales, with 1$σ$ uncertainties of 0.2 dex at $k=3-9 \\, \\rm Mpc^{-1}$ and 0.5 dex at $k=9-27 \\, \\rm Mpc^{-1}$, the smallest scales probed at these early times. For thermal-relic warm DM we constrain $m_{\\rm WDM} > 3.2\\, \\rm keV$ (95% CL), independent of lower-$z$ probes. Our results test small-scale structure formation in a new redshift window and demonstrate the promise of JWST to constrain the nature of DM.",
-"fit": 0.059,
-"gate": 1.0,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.011,
-"677884"
-],
-[
-0.01,
-"793723"
-],
-[
-0.002,
-"1686334"
-]
-],
-"topE": [
-[
-0.041,
-"2719600"
-],
-[
-0.023,
-"2735843"
-],
-[
-0.016,
-"1861378"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.03,
-0.12,
-0.0,
-0.07
-],
-"score": 3.4
+"score": 3.5
 },
 {
 "arxiv": "2612.27434",
@@ -2871,8 +2872,8 @@
 "1923685"
 ],
 [
-0.032,
-"2628447"
+0.033,
+"3173050"
 ]
 ],
 "isme": false,
@@ -3071,7 +3072,7 @@
 "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
 "authors": [
 "Wei-Xiang Feng",
-"Florian Kühnel"
+"Florian Kuhnel"
 ],
 "abstract": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background $μ$-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole. Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
 "fit": 0.062,
@@ -3384,7 +3385,7 @@
 "859733"
 ],
 [
-0.005,
+0.004,
 "1746620"
 ]
 ],
@@ -5061,8 +5062,8 @@
 "2677060"
 ],
 [
-0.005,
-"2698004"
+0.007,
+"3241902"
 ]
 ],
 "isme": false,
@@ -5145,7 +5146,7 @@
 "authors": [
 "Tsuneo Suzuki"
 ],
-"abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review how the YM mass gap is explained mainly on the basis of the works done by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
+"abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review compactly how the YM mass gap is explained on the basis of the works obtained by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
 "fit": 0.008,
 "gate": 0.17,
 "citR": [],
@@ -5345,11 +5346,11 @@
 ],
 [
 0.014,
-"1932468"
+"3243041"
 ],
 [
-0.013,
-"3193100"
+0.014,
+"1932468"
 ]
 ],
 "isme": false,
@@ -5359,7 +5360,7 @@
 "parts": [
 0.06,
 0.0,
-0.06,
+0.05,
 0.0,
 0.0
 ],
@@ -6189,7 +6190,7 @@
 "authors": [
 "M. Haddadi Moghaddam"
 ],
-"abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
+"abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part has the same leading-term form as this attractor at late times, with the rapidity profile fixed by the initial conditions, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that, in this setup, the large rapidity deviation $Y-η$ of the separable solution comes mainly from the initial fluid state. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
 "fit": 0.0,
 "gate": 0.0,
 "citR": [],

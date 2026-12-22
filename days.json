@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-21",
+  "page": "hep-ph-2026-12-21.html",
+  "built": "2026-12-22",
+  "code": "3a4f145764ee",
+  "nlist": 78,
+  "nrel": 12,
+  "top": [
+   {
+    "arxiv": "2612.25532",
+    "title": "Ditau Mass Reconstruction for TeV-Scale Resonances at the HL-LHC: Kinematic, Likelihood-Based and Machine-Learning Methods",
+    "score": 30.4,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2610.24063",
+    "title": "Testing Leptogenesis via CP asymmetries in Lepton-Number-Violating $W$ Decays at Colliders",
+    "score": 30.2,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2603.26373",
+    "title": "Constraints on axion-like particles via associated diboson production in hadronic collisions",
+    "score": 24.3,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "page": "hep-ph-2026-12-18.html",
-  "built": "2026-12-19",
+  "built": "2026-12-22",
   "code": "3a4f145764ee",
   "nlist": 109,
   "nrel": 15,
@@ -16,7 +44,7 @@
    {
     "arxiv": "2612.27388",
     "title": "Neutrino masses from inelastic dark matter in light of LZ",
-    "score": 47.8,
+    "score": 47.9,
     "section": "new"
    },
    {
