@@ -16,13 +16,13 @@
    {
     "arxiv": "2601.02503",
     "title": "Dark matter and scalar sector in a novel two-loop scotogenic neutrino mass model",
-    "score": 56.3,
+    "score": 61.4,
     "section": "replacement"
    },
    {
     "arxiv": "2606.04782",
     "title": "Contributions of scalar sector to oblique corrections in the minimal 331RHN model",
-    "score": 19.7,
+    "score": 19.1,
     "section": "replacement"
    }
   ]
@@ -33,7 +33,7 @@
   "built": "2026-12-23",
   "code": "3a4f145764ee",
   "nlist": 177,
-  "nrel": 35,
+  "nrel": 38,
   "top": [
    {
     "arxiv": "1903.03616",
