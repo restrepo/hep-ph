@@ -1059,7 +1059,7 @@
 "Frank Siegert"
 ],
 "abstract": "Heavy neutral leptons (HNL) are well-motivated extensions of the Standard Model that can account for the observed neutrino masses through the type-I seesaw mechanism. For small mixing with the active neutrinos they have macroscopic lifetimes and decay at a displaced vertex, which makes accurate Monte Carlo simulation of their production and decay essential for collider searches and for the interpretation of their results. We present an implementation of HNL production and displaced decay in the Sherpa event generator, covering leptonic and semileptonic decay channels. This work is the first application of Sherpa's framework for non-prompt hadronic decays to a BSM particle, realised entirely with existing Sherpa functionality. In this way, the decay of the HNL into arbitrary hadronic final states can be modelled with state-of-the-art methods, including intermediate meson resonances like the $ρ$ with effects from spin correlations and their width included natively. Spin correlations are retained through the full decay chain, from the production of the HNL to the decays of its decay products. The resulting polarisation observables, such as the energy sharing between the decay products, distinguish lepton-number-conserving from lepton-number-violating HNL decays and can thus be used to probe the Majorana nature of HNLs. Combined with multijet-merged predictions for the production process, this establishes Sherpa as a powerful tool for HNL phenomenology and long-lived particle searches at the LHC. The predictions are compared with those of MadGraph+Pythia 8 and agree for the production and decay kinematics in the limit of their respective validity.",
-"fit": 0.156,
+"fit": 0.116,
 "gate": 1.0,
 "citR": [],
 "citE": [
@@ -1075,7 +1075,7 @@
 "1671831"
 ],
 [
-0.023,
+0.024,
 "1249404"
 ]
 ],
@@ -1104,7 +1104,7 @@
 "watch": [],
 "parts": [
 0.06,
-0.18,
+0.19,
 0.37,
 0.0,
 0.77
@@ -1295,7 +1295,7 @@
 "section": "replacement",
 "recid": "3218965",
 "src": "INSPIRE",
-"nref": 43,
+"nref": 44,
 "title": "Fermion Mass and Mixing Patterns from Fusion Algebras",
 "authors": [
 "Jacques Distler",
@@ -1311,7 +1311,7 @@
 ],
 "topR": [
 [
-0.054,
+0.053,
 "509514"
 ],
 [
@@ -1325,11 +1325,11 @@
 ],
 "topE": [
 [
-0.192,
+0.189,
 "3144122"
 ],
 [
-0.104,
+0.102,
 "3110478"
 ],
 [
@@ -1346,11 +1346,11 @@
 "parts": [
 0.06,
 0.15,
-0.55,
+0.54,
 0.0,
 0.18
 ],
-"score": 16.7
+"score": 16.5
 },
 {
 "arxiv": "2612.32940",
@@ -3116,7 +3116,7 @@
 "section": "replacement",
 "recid": "3226664",
 "src": "INSPIRE",
-"nref": 30,
+"nref": 31,
 "title": "Angular analysis of the purely baryonic decays $Λ_b^0\\to n p\\bar p$ and $Λ_b^0\\toΛp\\bar p$",
 "authors": [
 "Chao-Qiang Geng",
@@ -3146,7 +3146,7 @@
 ],
 "topE": [
 [
-0.032,
+0.031,
 "1862925"
 ],
 [
@@ -3154,7 +3154,7 @@
 "3237429"
 ],
 [
-0.019,
+0.018,
 "3243041"
 ]
 ],
@@ -4595,7 +4595,7 @@
 "Nathaniel Craig"
 ],
 "abstract": "We present a Hamiltonian lattice formulation of chiral gauge theories in $3+1$ dimensions whose mirror fermions are gapped by a pairing field that preserves the gauge symmetry. Our approach is illustrated with two realizations of a gauge-invariant Hamiltonian coupling three generations of $\\mathbf{10}\\oplus\\overline{\\mathbf5}$ fermions to dynamical $\\mathrm{SU}(5)$ gauge fields; the same matter interaction admits the Standard Model gauge group. The first realization provides a rigorous proof of principle, while the second suggests realistic prospects for simulation.",
-"fit": 0.07,
+"fit": 0.077,
 "gate": 1.0,
 "citR": [],
 "citE": [],
@@ -7192,67 +7192,6 @@
 "score": 0.3
 },
 {
-"arxiv": "2612.35453",
-"section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 106,
-"title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
-"authors": [
-"Avik Banerjee",
-"Debsubhra Chakraborty",
-"Rick S. Gupta",
-"Tejaswini Majumdar"
-],
-"abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes. The fact that the general Dirichlet series yields an analytic function inside the region where it converges, naturally suggests analytic particle trajectories. Assuming further that these trajectories are not multi-sheeted, we derive a family of shifted Nevanlinna--Pick inequalities that jointly constrain the leading and daughter trajectories. We apply these bounds to the light-meson spectrum in QCD, and show that observed meson masses can be inferred to within a few percent of their true values. All the postdictions are consistent with the quoted experimental uncertainties. We further predict narrow mass ranges for higher-spin mesons that are yet to be observed.",
-"fit": 0.005,
-"gate": 0.09,
-"citR": [],
-"citE": [
-"2817040"
-],
-"topR": [
-[
-0.003,
-"2690106"
-],
-[
-0.003,
-"2855387"
-],
-[
-0.0,
-"926166"
-]
-],
-"topE": [
-[
-0.016,
-"1863322"
-],
-[
-0.006,
-"3095799"
-],
-[
-0.004,
-"3148101"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.06,
-0.01,
-0.04,
-0.0,
-0.0
-],
-"score": 0.3
-},
-{
 "arxiv": "2511.19127",
 "section": "replacement",
 "recid": "3085992",
@@ -7376,7 +7315,7 @@
 "section": "replacement",
 "recid": "3122933",
 "src": "INSPIRE",
-"nref": 130,
+"nref": 139,
 "title": "IceCube's convex all-sky neutrino spectrum consistent with the magnetically powered corona scenario for active galactic nuclei",
 "authors": [
 "Kohta Murase",
@@ -7409,11 +7348,11 @@
 "2796272"
 ],
 [
-0.01,
+0.009,
 "3127309"
 ],
 [
-0.009,
+0.008,
 "2941092"
 ]
 ],
@@ -7435,15 +7374,15 @@
 "section": "replacement",
 "recid": "3131595",
 "src": "INSPIRE",
-"nref": 46,
+"nref": 79,
 "title": "Black hole superradiance in Poincaré gauge theory",
 "authors": [
 "Sebastian Bahamonde",
 "Jorge Gigante Valcarcel"
 ],
 "abstract": "We investigate the phenomenon of black hole superradiance in the presence of torsion within the framework of Poincaré gauge theory. In particular, we show that whereas scalar fields undergo the standard superradiant energy extraction under the minimal coupling principle, the presence of a nonstationary torsion field in the space-time geometry enables the energy extraction from rotating black holes via chiral asymmetry of Dirac fermions, while preserving the Pauli exclusion principle.",
-"fit": 0.023,
-"gate": 0.46,
+"fit": 0.029,
+"gate": 0.58,
 "citR": [],
 "citE": [],
 "topR": [
@@ -7462,15 +7401,15 @@
 ],
 "topE": [
 [
-0.015,
+0.011,
 "1892885"
 ],
 [
-0.014,
+0.01,
 "1839576"
 ],
 [
-0.012,
+0.009,
 "2693756"
 ]
 ],
@@ -7481,7 +7420,7 @@
 "parts": [
 0.0,
 0.0,
-0.04,
+0.03,
 0.0,
 0.0
 ],
@@ -7844,6 +7783,67 @@
 "parts": [
 0.0,
 0.0,
+0.04,
+0.0,
+0.0
+],
+"score": 0.2
+},
+{
+"arxiv": "2612.35453",
+"section": "cross",
+"recid": "",
+"src": "arXiv source",
+"nref": 106,
+"title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
+"authors": [
+"Avik Banerjee",
+"Debsubhra Chakraborty",
+"Rick S. Gupta",
+"Tejaswini Majumdar"
+],
+"abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes. The fact that the general Dirichlet series yields an analytic function inside the region where it converges, naturally suggests analytic particle trajectories. Assuming further that these trajectories are not multi-sheeted, we derive a family of shifted Nevanlinna--Pick inequalities that jointly constrain the leading and daughter trajectories. We apply these bounds to the light-meson spectrum in QCD, and show that observed meson masses can be inferred to within a few percent of their true values. All the postdictions are consistent with the quoted experimental uncertainties. We further predict narrow mass ranges for higher-spin mesons that are yet to be observed.",
+"fit": 0.003,
+"gate": 0.07,
+"citR": [],
+"citE": [
+"2817040"
+],
+"topR": [
+[
+0.003,
+"2690106"
+],
+[
+0.003,
+"2855387"
+],
+[
+0.0,
+"926166"
+]
+],
+"topE": [
+[
+0.016,
+"1863322"
+],
+[
+0.006,
+"3095799"
+],
+[
+0.004,
+"3148101"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.06,
+0.01,
 0.04,
 0.0,
 0.0
@@ -8428,65 +8428,6 @@
 "score": 0.1
 },
 {
-"arxiv": "2605.09840",
-"section": "replacement",
-"recid": "3154237",
-"src": "INSPIRE",
-"nref": 17,
-"title": "Chiral Structure and Selection Rules in Light-Front Nucleon-Pentaquark Mixing",
-"authors": [
-"Fangcheng He",
-"Edward Shuryak",
-"Wan Wu",
-"Ismail Zahed"
-],
-"abstract": "We present a light-front Hamiltonian analysis of nucleon-pentaquark mixing induced by $σ$- and $π$-type transition operators in a fully Pauli-consistent five-quark basis. The pentaquark configurations are constructed using a systematic permutation-group classification of orbital, spin-flavor, and color degrees of freedom, and the hyperfine interaction is diagonalized to obtain orthonormal eigenchannels with definite quantum numbers. We compute the mixing coefficients for all 27 positive-parity P-wave pentaquark states using pion- and sigma-exchange interactions. All states with constituent spin $S=\\tfrac12$ or $S=\\tfrac32$ contribute to the physical nucleon wave function. Using this wave function, we calculate the sea-quark flavor asymmetry and obtain results comparable to experiment for the chosen pion-quark and sigma-quark couplings. With these couplings fixed, the five-quark component accounts for approximately $22\\%$ of the normalized nucleon state, with the remaining $78\\%$ in the three-quark core. These results show that nucleon-pentaquark mixing is governed primarily by symmetry selection rules and chiral structure, and that the five-quark content is dominated by a small number of dynamically selected channels.",
-"fit": 0.005,
-"gate": 0.1,
-"citR": [],
-"citE": [],
-"topR": [
-[
-0.0,
-"926166"
-],
-[
-0.0,
-"922002"
-],
-[
-0.0,
-"860906"
-]
-],
-"topE": [
-[
-0.018,
-"2063283"
-],
-[
-0.014,
-"1710056"
-],
-[
-0.012,
-"2771314"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [],
-"watch": [],
-"parts": [
-0.0,
-0.0,
-0.05,
-0.0,
-0.0
-],
-"score": 0.1
-},
-{
 "arxiv": "2612.28104",
 "section": "replacement",
 "recid": "3244923",
@@ -8549,7 +8490,7 @@
 "section": "replacement",
 "recid": "3228189",
 "src": "INSPIRE",
-"nref": 37,
+"nref": 38,
 "title": "Quantitative Junction Transport Modeling of RHIC Charge and Baryon Stopping",
 "authors": [
 "Ashish Pandav",
@@ -9706,9 +9647,9 @@
 {
 "arxiv": "2612.33735",
 "section": "cross",
-"recid": "",
-"src": "arXiv source",
-"nref": 60,
+"recid": "3246600",
+"src": "INSPIRE",
+"nref": 64,
 "title": "Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma",
 "authors": [
 "Seungjun Lee",
@@ -9740,11 +9681,11 @@
 ],
 "topE": [
 [
-0.008,
+0.007,
 "3171459"
 ],
 [
-0.002,
+0.003,
 "3193100"
 ],
 [
@@ -10056,6 +9997,65 @@
 "score": 0.0
 },
 {
+"arxiv": "2605.09840",
+"section": "replacement",
+"recid": "3154237",
+"src": "INSPIRE",
+"nref": 26,
+"title": "Chiral Structure and Selection Rules in Light-Front Nucleon-Pentaquark Mixing",
+"authors": [
+"Fangcheng He",
+"Edward Shuryak",
+"Wan Wu",
+"Ismail Zahed"
+],
+"abstract": "We present a light-front Hamiltonian analysis of nucleon-pentaquark mixing induced by $σ$- and $π$-type transition operators in a fully Pauli-consistent five-quark basis. The pentaquark configurations are constructed using a systematic permutation-group classification of orbital, spin-flavor, and color degrees of freedom, and the hyperfine interaction is diagonalized to obtain orthonormal eigenchannels with definite quantum numbers. We compute the mixing coefficients for all 27 positive-parity P-wave pentaquark states using pion- and sigma-exchange interactions. All states with constituent spin $S=\\tfrac12$ or $S=\\tfrac32$ contribute to the physical nucleon wave function. Using this wave function, we calculate the sea-quark flavor asymmetry and obtain results comparable to experiment for the chosen pion-quark and sigma-quark couplings. With these couplings fixed, the five-quark component accounts for approximately $22\\%$ of the normalized nucleon state, with the remaining $78\\%$ in the three-quark core. These results show that nucleon-pentaquark mixing is governed primarily by symmetry selection rules and chiral structure, and that the five-quark content is dominated by a small number of dynamically selected channels.",
+"fit": 0.004,
+"gate": 0.07,
+"citR": [],
+"citE": [],
+"topR": [
+[
+0.0,
+"926166"
+],
+[
+0.0,
+"922002"
+],
+[
+0.0,
+"860906"
+]
+],
+"topE": [
+[
+0.011,
+"1710056"
+],
+[
+0.008,
+"2817040"
+],
+[
+0.008,
+"1688995"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [],
+"watch": [],
+"parts": [
+0.0,
+0.0,
+0.03,
+0.0,
+0.0
+],
+"score": 0.0
+},
+{
 "arxiv": "2611.37918",
 "section": "replacement",
 "recid": "3235414",
@@ -10292,14 +10292,14 @@
 "section": "replacement",
 "recid": "3183680",
 "src": "INSPIRE",
-"nref": 15,
+"nref": 63,
 "title": "Dynamical Quarks in the Ensemble of Center Vortices with Monopole Defects: Color Confinement Beyond External Probes",
 "authors": [
 "Luis E. Oxman"
 ],
 "abstract": "We consider the interaction of dynamical quarks with the ensemble of oriented and nonoriented center vortices proposed to describe flux-tube formation between quark probes in pure Yang-Mills theory. Bosonization of the color currents leads to a fluid-like description of the quark sector. Within this framework, the vortex--monopole condensate dynamically enforces color neutrality on isolated finite-energy excitations. We next investigate localization through a gauge-invariant baryonic correlator. We find that separating the color currents induces an energy cost in the ensemble that grows at least linearly with their typical separation, even when the currents spread out. This confining response persists in a regime of partial screening by sea quarks, thus providing a mechanism for the localization of dynamical quarks into finite-size hadronic states. The resulting picture, rooted in the correlations between center vortices and monopoles, is consistent with lattice evidence that removing center vortices drastically alters the low-lying hadron spectrum.",
-"fit": 0.0,
-"gate": 0.0,
+"fit": 0.001,
+"gate": 0.03,
 "citR": [],
 "citE": [],
 "topR": [
@@ -10318,16 +10318,16 @@
 ],
 "topE": [
 [
-0.0,
-"939581"
+0.006,
+"3088651"
 ],
 [
-0.0,
-"922180"
+0.001,
+"1688995"
 ],
 [
-0.0,
-"914987"
+0.001,
+"2817040"
 ]
 ],
 "isme": false,
@@ -10337,7 +10337,7 @@
 "parts": [
 0.0,
 0.0,
-0.0,
+0.02,
 0.0,
 0.0
 ],

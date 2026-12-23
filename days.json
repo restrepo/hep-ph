@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-23",
+  "page": "hep-ph-2026-12-23.html",
+  "built": "2026-12-23",
+  "code": "3a4f145764ee",
+  "nlist": 111,
+  "nrel": 9,
+  "top": [
+   {
+    "arxiv": "2612.37160",
+    "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
+    "score": 72.0,
+    "section": "new"
+   },
+   {
+    "arxiv": "2601.02503",
+    "title": "Dark matter and scalar sector in a novel two-loop scotogenic neutrino mass model",
+    "score": 56.3,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2606.04782",
+    "title": "Contributions of scalar sector to oblique corrections in the minimal 331RHN model",
+    "score": 19.7,
+    "section": "replacement"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "page": "hep-ph-2026-12-22.html",
-  "built": "2026-12-22",
+  "built": "2026-12-23",
   "code": "3a4f145764ee",
   "nlist": 177,
   "nrel": 35,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-21",
   "page": "hep-ph-2026-12-21.html",
-  "built": "2026-12-22",
+  "built": "2026-12-23",
   "code": "3a4f145764ee",
   "nlist": 78,
   "nrel": 12,
