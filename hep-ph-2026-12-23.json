@@ -15,8 +15,8 @@
 "gate": 1.0,
 "citR": [
 "1686334",
-"1365306",
-"1249404"
+"1249404",
+"1365306"
 ],
 "citE": [
 "2794409",
@@ -100,10 +100,10 @@
 "fit": 0.553,
 "gate": 1.0,
 "citR": [
-"1708907",
 "1365306",
-"1455793",
-"1402978"
+"1708907",
+"1402978",
+"1455793"
 ],
 "citE": [
 "1255324",
@@ -287,71 +287,6 @@
 "score": 17.5
 },
 {
-"arxiv": "2606.02709",
-"section": "replacement",
-"recid": "3164820",
-"src": "INSPIRE",
-"nref": 109,
-"title": "Anatomy and Phenomenology of Minimal Flavor Deconstruction in the Lepton Sector",
-"authors": [
-"Antonio Masiero",
-"Paride Paradisi",
-"Daniel Queiroz",
-"Andrea Sainaghi",
-"Nicola Valori",
-"Oscar Vives"
-],
-"abstract": "We investigate the low-energy phenomenology of a minimal flavor-deconstructed framework in the lepton sector within an effective field theory approach, focusing on the interplay between flavor and CP violation. Starting from the ultraviolet completion of the model, we derive the effective Yukawa structure through a systematic spurion expansion beyond leading order and identify the dominant sources of flavor and CP violation. We show that, while leading-order effects to dipole operators are approximately aligned with the Yukawa matrices, next-to-leading order contributions generically induce physical CP-violating phases and flavor misalignment, leading to potentially observable low-energy signals. After constructing the corresponding low-energy effective theory, we analyze the phenomenological implications for charged lepton flavor violating observables, lepton flavor universality tests, and electric dipole moments (EDMs). We find that future searches for $μ-e$ conversion and the electron EDM can probe scales in the multi-10~TeV range under natural assumptions on the flavor structure and CP phases. Our results highlight the complementarity between flavor-violating and CP-violating observables and demonstrate that precision measurements in the lepton sector provide a powerful probe of flavor-deconstructed scenarios beyond the direct reach of collider experiments.",
-"fit": 0.219,
-"gate": 1.0,
-"citR": [],
-"citE": [
-"2817040"
-],
-"topR": [
-[
-0.033,
-"1854224"
-],
-[
-0.022,
-"2690106"
-],
-[
-0.014,
-"1116165"
-]
-],
-"topE": [
-[
-0.091,
-"3178456"
-],
-[
-0.069,
-"3173050"
-],
-[
-0.061,
-"2068399"
-]
-],
-"isme": false,
-"coauthors": [],
-"topics": [
-"lepton flavor violation"
-],
-"watch": [],
-"parts": [
-0.06,
-0.1,
-0.26,
-0.0,
-0.36
-],
-"score": 12.5
-},
-{
 "arxiv": "2604.01125",
 "section": "replacement",
 "recid": "3138592",
@@ -411,6 +346,71 @@
 0.01
 ],
 "score": 12.4
+},
+{
+"arxiv": "2606.02709",
+"section": "replacement",
+"recid": "3164820",
+"src": "INSPIRE",
+"nref": 114,
+"title": "Anatomy and Phenomenology of Minimal Flavor Deconstruction in the Lepton Sector",
+"authors": [
+"Antonio Masiero",
+"Paride Paradisi",
+"Daniel Queiroz",
+"Andrea Sainaghi",
+"Nicola Valori",
+"Oscar Vives"
+],
+"abstract": "We investigate the low-energy phenomenology of a minimal flavor-deconstructed framework in the lepton sector within an effective field theory approach, focusing on the interplay between flavor and CP violation. Starting from the ultraviolet completion of the model, we derive the effective Yukawa structure through a systematic spurion expansion beyond leading order and identify the dominant sources of flavor and CP violation. We show that, while leading-order effects to dipole operators are approximately aligned with the Yukawa matrices, next-to-leading order contributions generically induce physical CP-violating phases and flavor misalignment, leading to potentially observable low-energy signals. After constructing the corresponding low-energy effective theory, we analyze the phenomenological implications for charged lepton flavor violating observables, lepton flavor universality tests, and electric dipole moments (EDMs). We find that future searches for $μ-e$ conversion and the electron EDM can probe scales in the multi-10~TeV range under natural assumptions on the flavor structure and CP phases. Our results highlight the complementarity between flavor-violating and CP-violating observables and demonstrate that precision measurements in the lepton sector provide a powerful probe of flavor-deconstructed scenarios beyond the direct reach of collider experiments.",
+"fit": 0.221,
+"gate": 1.0,
+"citR": [],
+"citE": [
+"2817040"
+],
+"topR": [
+[
+0.032,
+"1854224"
+],
+[
+0.021,
+"2690106"
+],
+[
+0.014,
+"1116165"
+]
+],
+"topE": [
+[
+0.089,
+"3178456"
+],
+[
+0.067,
+"3173050"
+],
+[
+0.059,
+"2068399"
+]
+],
+"isme": false,
+"coauthors": [],
+"topics": [
+"lepton flavor violation"
+],
+"watch": [],
+"parts": [
+0.06,
+0.09,
+0.25,
+0.0,
+0.36
+],
+"score": 12.3
 },
 {
 "arxiv": "2605.27521",
@@ -605,14 +605,14 @@
 "section": "new",
 "recid": "3247209",
 "src": "INSPIRE",
-"nref": 39,
+"nref": 43,
 "title": "Low-scale leptogenesis implications of the residual CP symmetry scenario",
 "authors": [
 "Shuai Zhang",
 "Zhen-hua Zhao"
 ],
 "abstract": "In this paper, we investigate the leptogenesis implications of a specific scenario within the type-I seesaw framework involving three right-handed neutrinos (RHNs): all three RHNs participate in the generation of light-neutrino masses, whereas only two of them are responsible for leptogenesis; moreover, the CP violation necessary for leptogenesis arises exclusively from either the Dirac phase or the relevant Majorana-phase combination of the PMNS neutrino mixing matrix. Such a scenario can be naturally realized via residual CP symmetries. To render the leptogenesis mechanism poten- tially accessible to low-energy experiments, we focus on realizations of low-scale leptogenesis, which can be achieved through quasi-degenerate RHNs in either the resonant or the Akhmedov-Rubakov- Smirnov leptogenesis regimes. For completeness, we consider two distinct RHN mass spectra: one with three quasi-degenerate states, and another with a leptogenesis-sourcing pair accompanied by a much heavier state. For each of these possibilities, we identify the parameter regions that allow for successful leptogenesis and explore their implications for low-energy observables, including the neutrinoless double-beta decay effective mass $m_{ββ}$ and the active-sterile neutrino mixing strength and flavor compositons.",
-"fit": 0.107,
+"fit": 0.13,
 "gate": 1.0,
 "citR": [],
 "citE": [
@@ -620,29 +620,29 @@
 ],
 "topR": [
 [
-0.037,
+0.049,
 "922002"
+],
+[
+0.017,
+"1249404"
 ],
 [
 0.014,
 "713693"
-],
-[
-0.012,
-"1249404"
 ]
 ],
 "topE": [
 [
-0.079,
-"3152380"
-],
-[
-0.073,
+0.085,
 "3148101"
 ],
 [
-0.072,
+0.084,
+"3152380"
+],
+[
+0.08,
 "2851262"
 ]
 ],
@@ -652,12 +652,12 @@
 "watch": [],
 "parts": [
 0.06,
-0.1,
-0.23,
+0.13,
+0.24,
 0.0,
 0.06
 ],
-"score": 9.1
+"score": 10.2
 },
 {
 "arxiv": "2604.12435",
@@ -2879,7 +2879,7 @@
 "Sorush Sanei",
 "K. Azizi"
 ],
-"abstract": "I this study, we investigate the transverse spatial structure of the pion using the valence-quark generalized parton distributions (GPDs) at zero-skewness extracted by the MMGPDs Collaboration from a comprehensive analysis of spacelike pion electromagnetic form factor data. In particular, we determine the impact-parameter-dependent (IPD) GPDs, construct tomographic maps of the pion and calculate its mean-square impact parameter and charge radius. Our results show a considerable correlation between the longitudinal momentum fraction $ x $ and the transverse spatial distribution of valence quarks. The results obtained for the mean-square impact parameter exhibits the increasing localization of high-momentum quarks near the pion's transverse center of momentum. A central feature of this work is a comprehensive and systematic comparison of pion tomography across a wide range of phenomenological and theoretical approaches. In particular, we examine the similarities and differences among existing determinations of the pion GPDs, IPD distributions, and mean-square impact parameter and investigate the sensitivity of the inferred transverse structure to the underlying theoretical assumptions and parametrizations. Our result obtained for the pion charge radius, $ r_π=0.661\\pm0.015~\\mathrm{fm} $, is in excellent agreement with the Particle Data Group value. We provide also an extensive comparison with experimental measurements, phenomenological extractions and theoretical predictions. The present study provides a data-constrained tomographic picture of the pion and a comprehensive benchmark for assessing current descriptions of its internal structure.",
+"abstract": "We investigate the transverse spatial structure of the pion using the valence-quark generalized parton distributions (GPDs) at zero-skewness extracted by the MMGPDs Collaboration from a comprehensive analysis of spacelike pion electromagnetic form factor data. In particular, we determine the impact-parameter-dependent (IPD) GPDs, construct tomographic maps of the pion and calculate its mean-square impact parameter and charge radius. Our results show a considerable correlation between the longitudinal momentum fraction $ x $ and the transverse spatial distribution of valence quarks. The results obtained for the mean-square impact parameter exhibits the increasing localization of high-momentum quarks near the pion's transverse center of momentum. A central feature of this work is a comprehensive and systematic comparison of pion tomography across a wide range of phenomenological and theoretical approaches. In particular, we examine the similarities and differences among existing determinations of the pion GPDs, IPD distributions, and mean-square impact parameter and investigate the sensitivity of the inferred transverse structure to the underlying theoretical assumptions and parametrizations. Our result obtained for the pion charge radius, $ r_π=0.661\\pm0.015~\\mathrm{fm} $, is in excellent agreement with the Particle Data Group value. We provide also an extensive comparison with experimental measurements, phenomenological extractions and theoretical predictions. The present study provides a data-constrained tomographic picture of the pion and a comprehensive benchmark for assessing current descriptions of its internal structure.",
 "fit": 0.03,
 "gate": 0.59,
 "citR": [],
@@ -5158,7 +5158,7 @@
 "Nils Heyer",
 "Christian Glaser"
 ],
-"abstract": "Polar ice is the detector medium of choice for several current and future radio-based neutrino detectors. To understand and interpret the signals measured by their antennas, the glacial ice through which the radio waves propagate for several kilometers must be modeled with sufficient precision. Due to gravitational pressure and glacial ice flow, South Polar ice is an anisotropic medium, i.e., the refractive index has a small directional dependency. This alters radio signals traversing it by changing their polarization and introducing a time shift. For the first time, we quantify the impact on the ability to reconstruct the neutrino's energy and direction. We find that these birefringence effects can be learned by a deep-learning model used to reconstruct neutrino properties, achieving energy and direction resolution similar to or better than that of previous studies that ignored birefringence. Furthermore, the sensitivity of radio detectors is impacted by birefringence in a small but non-negligible way, by reducing the amount of detectable neutrino interactions by up to 5\\% when the trigger is based on a vertically polarized antenna but increasing the detection rate by up to 10\\% when the trigger is based on a horizontally polarized antenna.",
+"abstract": "Polar ice is the detector medium of choice for several current and future radio-based neutrino detectors. To understand and interpret the signals measured by their antennas, the glacial ice through which the radio waves propagate for several kilometers must be modeled with sufficient precision. Due to gravitational pressure and glacial ice flow, South Polar ice is an anisotropic medium, i.e., the refractive index has a small directional dependency. This alters radio signals traversing it by changing their polarization and introducing a time shift. For the first time, we quantify the impact on the ability to reconstruct the neutrino's energy and direction. We find that these birefringence effects can be learned by a deep-learning model used to reconstruct neutrino properties, achieving energy and direction resolution similar to or better than that of previous studies that ignored birefringence. Furthermore, the sensitivity of radio detectors is impacted by birefringence in a small but non-negligible way, by reducing the amount of detectable neutrino interactions by up to 10% when the trigger is based on a vertically polarized antenna but increasing the detection rate by up to 10% when the trigger is based on a horizontally polarized antenna.",
 "fit": 0.005,
 "gate": 0.1,
 "citR": [],
