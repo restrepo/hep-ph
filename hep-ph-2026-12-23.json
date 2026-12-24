@@ -14,13 +14,13 @@
 "fit": 0.521,
 "gate": 1.0,
 "citR": [
-"1686334",
+"1365306",
 "1249404",
-"1365306"
+"1686334"
 ],
 "citE": [
-"2794409",
 "2963992",
+"2794409",
 "2697223",
 "1513790",
 "2614919",
@@ -100,10 +100,10 @@
 "fit": 0.553,
 "gate": 1.0,
 "citR": [
-"1365306",
-"1708907",
 "1402978",
-"1455793"
+"1708907",
+"1455793",
+"1365306"
 ],
 "citE": [
 "1255324",
@@ -2577,7 +2577,7 @@
 "section": "replacement",
 "recid": "3161842",
 "src": "INSPIRE",
-"nref": 95,
+"nref": 96,
 "title": "Validity of the Effective Theory of Multifield Inflation",
 "authors": [
 "Andrea Ambrosi de Magistris",
