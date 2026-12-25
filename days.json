@@ -1,8 +1,36 @@
 [
  {
+  "date": "2026-12-25",
+  "page": "hep-ph-2026-12-25.html",
+  "built": "2026-12-25",
+  "code": "3a4f145764ee",
+  "nlist": 66,
+  "nrel": 11,
+  "top": [
+   {
+    "arxiv": "2603.15382",
+    "title": "A Minimal Realization of Type-I Seesaw with Radiative Dirac Masses via a Non-Invertible Fusion Rule",
+    "score": 66.8,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2512.09072",
+    "title": "Dark Matter Relic Density Profiles in Controlled Benchmark Scenarios: A Comparative Study of the IDM, MSSM, and NMSSM",
+    "score": 48.5,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.40034",
+    "title": "Exothermic inelastic scattering in two-fermion Higgs-portal dark matter",
+    "score": 43.5,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "page": "hep-ph-2026-12-24.html",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "code": "3a4f145764ee",
   "nlist": 89,
   "nrel": 13,
@@ -30,7 +58,7 @@
  {
   "date": "2026-12-23",
   "page": "hep-ph-2026-12-23.html",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "code": "3a4f145764ee",
   "nlist": 111,
   "nrel": 10,
