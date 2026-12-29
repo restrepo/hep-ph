@@ -15,8 +15,8 @@
 "fit": 0.647,
 "gate": 1.0,
 "citR": [
-"1904961",
-"1755250"
+"1755250",
+"1904961"
 ],
 "citE": [
 "3110478",
@@ -32,8 +32,8 @@
 "1796734",
 "1764403",
 "1744787",
-"1667059",
 "1759881",
+"1667059",
 "1730029",
 "1720924",
 "2817040"
@@ -3130,9 +3130,9 @@
 {
 "arxiv": "2612.40946",
 "section": "new",
-"recid": "",
-"src": "arXiv source",
-"nref": 32,
+"recid": "31068",
+"src": "INSPIRE",
+"nref": 31,
 "title": "Sea quark content of nucleons: Flavour distribution asymmetry or isospin symmetry breaking?",
 "authors": [
 "Bo-Qiang Ma"
