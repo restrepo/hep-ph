@@ -5,7 +5,7 @@
   "built": "2026-12-30",
   "code": "3a4f145764ee",
   "nlist": 82,
-  "nrel": 16,
+  "nrel": 17,
   "top": [
    {
     "arxiv": "2511.10733",
@@ -22,7 +22,7 @@
    {
     "arxiv": "2612.47116",
     "title": "Revisiting the LHC limits on doubly charged scalar masses in the realistic Type-II seesaw model",
-    "score": 37.4,
+    "score": 37.0,
     "section": "new"
    }
   ]
