@@ -1,29 +1,57 @@
 [
  {
+  "date": "2026-12-30",
+  "page": "hep-ph-2026-12-30.html",
+  "built": "2026-12-30",
+  "code": "3a4f145764ee",
+  "nlist": 82,
+  "nrel": 16,
+  "top": [
+   {
+    "arxiv": "2511.10733",
+    "title": "FeynRules and UFO models for $ν$SMEFT: operators of dimensions five and six",
+    "score": 43.3,
+    "section": "replacement"
+   },
+   {
+    "arxiv": "2612.46259",
+    "title": "Phenomenology of the flavor-dependent $U(1)_X$ model with an additional Higgs doublet",
+    "score": 41.1,
+    "section": "new"
+   },
+   {
+    "arxiv": "2612.47116",
+    "title": "Revisiting the LHC limits on doubly charged scalar masses in the realistic Type-II seesaw model",
+    "score": 37.4,
+    "section": "new"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "page": "hep-ph-2026-12-29.html",
-  "built": "2026-12-29",
+  "built": "2026-12-30",
   "code": "3a4f145764ee",
   "nlist": 134,
-  "nrel": 23,
+  "nrel": 24,
   "top": [
    {
     "arxiv": "2612.44711",
     "title": "Scotogenic Dark Matter under Kination: Muon Collider Signatures",
-    "score": 61.2,
+    "score": 66.8,
     "section": "new"
+   },
+   {
+    "arxiv": "2606.16686",
+    "title": "A Minimal Dark $U(1)_D$ Framework for Inverse Seesaw Neutrino Masses and Dark Matter",
+    "score": 47.2,
+    "section": "replacement"
    },
    {
     "arxiv": "2612.42125",
     "title": "Exothermic LZ event, inelastic Majorana dark matter, and the spin-0 portal",
     "score": 44.1,
     "section": "new"
-   },
-   {
-    "arxiv": "2606.16686",
-    "title": "A Minimal Dark $U(1)_D$ Framework for Inverse Seesaw Neutrino Masses and Dark Matter",
-    "score": 38.4,
-    "section": "replacement"
    }
   ]
  },
