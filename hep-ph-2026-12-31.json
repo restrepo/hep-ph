@@ -4222,7 +4222,7 @@
 "1402978"
 ],
 [
-0.005,
+0.004,
 "1397629"
 ]
 ],
@@ -4232,7 +4232,7 @@
 "2739855"
 ],
 [
-0.014,
+0.013,
 "1688995"
 ],
 [
@@ -4549,7 +4549,7 @@
 "section": "replacement",
 "recid": "3155135",
 "src": "INSPIRE",
-"nref": 290,
+"nref": 284,
 "title": "Spin dynamics and polarization in relativistic systems: recent developments",
 "authors": [
 "Sourav Dey",
