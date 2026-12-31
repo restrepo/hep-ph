@@ -23,8 +23,8 @@
 "3221883",
 "3205155",
 "2962467",
-"2115290",
 "1862804",
+"2115290",
 "1724453",
 "1294681",
 "1413755",
@@ -614,12 +614,12 @@
 "recid": "3248421",
 "src": "INSPIRE",
 "nref": 25,
-"title": "Modular $A_5$ Inverse Seesaw Model for Neutrinos",
+"title": "Neutrino Masses and Mixing in $A_5$ Modular Flavor Model with Inverse Seesaw",
 "authors": [
 "H. Bora",
 "Ng. K. Francis"
 ],
-"abstract": "We perform a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry realized through the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions gives the modular structure needed to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally allows for small active neutrino masses, while permitting an extended neutral fermion sector. We perform a numerical analysis to study the phenomenological viability of the model taking into account the present $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of the absolute neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We also investigate the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
+"abstract": "We present a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry framework incorporating the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions, providing the modular structure required to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally accounts for small active neutrino masses, while permitting an extended neutral fermion sector. We investigate the phenomenologically viability of the model through a numerical analysis, taking into account the current $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We further test the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally, we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
 "fit": 0.101,
 "gate": 1.0,
 "citR": [],
@@ -655,9 +655,9 @@
 "isme": false,
 "coauthors": [],
 "topics": [
+"neutrino mass and mixing",
 "neutrino oscillation data",
 "neutrino mass",
-"seesaw model",
 "seesaw mechanism",
 "majorana mass",
 "neutrino oscillation"
@@ -668,9 +668,9 @@
 0.07,
 0.42,
 0.0,
-0.85
+0.92
 ],
-"score": 17.0
+"score": 17.7
 },
 {
 "arxiv": "2612.41710",
@@ -5158,7 +5158,8 @@
 "E. Nebbia",
 "A. Pilloni",
 "A. D. Polosa",
-"G. Recine"
+"G. Recine",
+"L. Rodríguez-Lamas"
 ],
 "abstract": "The CMS collaboration has measured the X(3872)-to-psi(2S) yield ratio in Pb--Pb collisions at 15 < pT < 50 GeV, with a central value about ten times larger than in pp, suggesting an X(3872) nuclear modification factor above one. We show that a loosely bound DD* molecule cannot do this. At these pT values the molecule forms in vacuum, long after the fireball has dissolved, so the medium cannot act on its binding: all that matters is how many DD* pairs emerge with small relative momentum. Pairs born at the same hard vertex can only be depleted by the medium, which pushes them out of the pT window and smears their relative momentum away from threshold. Pairs from different vertices, however abundant in central collisions, are too rarely close in momentum to matter. Under general assumptions this yields an upper bound: a molecular X(3872) cannot be less suppressed than open charm at the same pT, so its nuclear modification factor lies well below one. Semi-analytic estimates and simulations with the parton and hadron cascade model PACIAE, which reproduces the measured prompt D^0 spectra, confirm the bound. A measurement of the X(3872)/D^0 ratio in Pb--Pb at the level of tens of percent would be decisive: for a molecule, it must fall well below its pp value.",
 "fit": 0.007,
